@@ -1,57 +1,9 @@
 {
-  "timestamp": "2026-12-19T01:06:00.166Z",
-  "totalScraped": 105,
+  "timestamp": "2026-12-19T07:33:15.325Z",
+  "totalScraped": 106,
   "totalTargets": 107,
-  "changedCount": 105,
+  "changedCount": 106,
   "results": [
-    {
-      "url": "https://www.amazon.ca",
-      "name": "Shop on Amazon.ca",
-      "type": "enterprise",
-      "region": "international",
-      "category": "general",
-      "title": "Amazon.ca",
-      "description": "",
-      "seo": {
-        "title": "Amazon.ca",
-        "metaDescription": "",
-        "h1Count": 0,
-        "h2Count": 0,
-        "images": 0,
-        "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "",
-        "ogTitle": "",
-        "schemaOrg": false
-      },
-      "accessibility": {
-        "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 0
-      },
-      "performance": {
-        "scripts": 0,
-        "stylesheets": 1,
-        "iframes": 0
-      },
-      "security": {
-        "isHttps": true,
-        "mixedContent": 0
-      },
-      "content": {
-        "wordCount": 23,
-        "headings": 1
-      },
-      "scrapedAt": "2026-12-19T01:01:46.125Z",
-      "hash": "fe06a898bb9769e4a501e468dd3348a6",
-      "scores": {
-        "accessibility": 80,
-        "seo": 55,
-        "performance": 100,
-        "security": 100,
-        "overall": 84
-      }
-    },
     {
       "url": "https://www.apple.com",
       "name": "Apple",
@@ -67,7 +19,7 @@
         "h2Count": 38,
         "images": 51,
         "imagesWithoutAlt": 0,
-        "links": 363,
+        "links": 362,
         "canonical": "https://www.apple.com/",
         "ogTitle": "Apple",
         "schemaOrg": true
@@ -79,7 +31,7 @@
       },
       "performance": {
         "scripts": 17,
-        "stylesheets": 10,
+        "stylesheets": 9,
         "iframes": 0
       },
       "security": {
@@ -87,11 +39,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4628,
+        "wordCount": 4597,
         "headings": 56
       },
-      "scrapedAt": "2026-12-19T01:01:48.161Z",
-      "hash": "69e6bd91f5c6d71a6ebb37c01918d77b",
+      "scrapedAt": "2026-12-19T07:29:31.355Z",
+      "hash": "c40c085b15d8fe30c3ec6a7232bb2d4f",
       "scores": {
         "accessibility": 100,
         "seo": 85,
@@ -112,40 +64,40 @@
         "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & AppsYour Privacy Choices Opt-Out Icon",
         "metaDescription": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
         "h1Count": 1,
-        "h2Count": 17,
-        "images": 24,
+        "h2Count": 30,
+        "images": 48,
         "imagesWithoutAlt": 0,
-        "links": 119,
-        "canonical": "https://www.microsoft.com/en-ca",
+        "links": 138,
+        "canonical": "https://www.microsoft.com/en-us",
         "ogTitle": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-        "schemaOrg": false
+        "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 2
+        "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 170,
-        "stylesheets": 13,
-        "iframes": 2
+        "scripts": 315,
+        "stylesheets": 14,
+        "iframes": 3
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 808,
-        "headings": 23
+        "wordCount": 5269,
+        "headings": 35
       },
-      "scrapedAt": "2026-12-19T01:01:50.770Z",
-      "hash": "5cb150896c65f8498b1f127438379806",
+      "scrapedAt": "2026-12-19T07:29:34.569Z",
+      "hash": "374acda39a88fa594f6bc69f5e4b7f75",
       "scores": {
         "accessibility": 100,
-        "seo": 95,
+        "seo": 100,
         "performance": 65,
         "security": 100,
-        "overall": 90
+        "overall": 91
       }
     },
     {
@@ -154,46 +106,46 @@
       "type": "enterprise",
       "region": "us",
       "category": "technology",
-      "title": "Amazon.com",
-      "description": "",
+      "title": "Amazon.com. Spend less. Smile more.",
+      "description": "Free shipping on millions of items. Get the best of Shopping and Entertainment with Prime. Enjoy low prices and great deals on the largest selection of everyday essentials and other products, including fashion, home, beauty, electronics, Alexa Devices, sporting goods, toys, automotive, pets, baby, books, video games, musical instruments, office supplies, and more.",
       "seo": {
-        "title": "Amazon.com",
-        "metaDescription": "",
+        "title": "Amazon.com. Spend less. Smile more.",
+        "metaDescription": "Free shipping on millions of items. Get the best of Shopping and Entertainment with Prime. Enjoy low prices and great deals on the largest selection of everyday essentials and other products, including fashion, home, beauty, electronics, Alexa Devices, sporting goods, toys, automotive, pets, baby, books, video games, musical instruments, office supplies, and more.",
         "h1Count": 0,
-        "h2Count": 0,
-        "images": 0,
+        "h2Count": 17,
+        "images": 46,
         "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "",
+        "links": 140,
+        "canonical": "https://www.amazon.com/",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 0
+        "formLabels": 26,
+        "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 0,
-        "stylesheets": 1,
-        "iframes": 0
+        "scripts": 137,
+        "stylesheets": 8,
+        "iframes": 1
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 21,
-        "headings": 1
+        "wordCount": 14489,
+        "headings": 17
       },
-      "scrapedAt": "2026-12-19T01:01:52.591Z",
-      "hash": "6b5a20f1a15801788b834d996e50ef6d",
+      "scrapedAt": "2026-12-19T07:29:36.754Z",
+      "hash": "ab39aeb1ebca3740ffb1580409d7de0f",
       "scores": {
-        "accessibility": 80,
-        "seo": 55,
-        "performance": 100,
+        "accessibility": 100,
+        "seo": 80,
+        "performance": 80,
         "security": 100,
-        "overall": 84
+        "overall": 90
       }
     },
     {
@@ -211,7 +163,7 @@
         "h2Count": 4,
         "images": 8,
         "imagesWithoutAlt": 0,
-        "links": 50,
+        "links": 49,
         "canonical": "https://about.google/",
         "ogTitle": "About Google: Our products, technology and company information",
         "schemaOrg": true
@@ -222,7 +174,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 11,
+        "scripts": 10,
         "stylesheets": 3,
         "iframes": 1
       },
@@ -231,11 +183,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 391,
+        "wordCount": 353,
         "headings": 11
       },
-      "scrapedAt": "2026-12-19T01:01:54.384Z",
-      "hash": "0bde27ab673bbf6445f8c3e181ef325e",
+      "scrapedAt": "2026-12-19T07:29:38.437Z",
+      "hash": "12ddb5be61ea6a592216d54ea6952c69",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -282,7 +234,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:01:56.114Z",
+      "scrapedAt": "2026-12-19T07:29:40.020Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -305,9 +257,9 @@
         "metaDescription": "",
         "h1Count": 1,
         "h2Count": 41,
-        "images": 17,
+        "images": 18,
         "imagesWithoutAlt": 4,
-        "links": 112,
+        "links": 114,
         "canonical": "https://www.jpmorganchase.com/",
         "ogTitle": "Home | JPMorganChase",
         "schemaOrg": false
@@ -327,11 +279,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1327,
+        "wordCount": 1364,
         "headings": 60
       },
-      "scrapedAt": "2026-12-19T01:01:58.494Z",
-      "hash": "c7ddd5307fb084c445c60c4f94f442d8",
+      "scrapedAt": "2026-12-19T07:29:42.209Z",
+      "hash": "d613cd6e6a4c7d9fbd396a079e156c02",
       "scores": {
         "accessibility": 60,
         "seo": 80,
@@ -346,28 +298,28 @@
       "type": "enterprise",
       "region": "us",
       "category": "finance",
-      "title": "Visa, a trusted leader in digital payments | Visa",
-      "description": "",
+      "title": "Access payment solutions, security, and card benefits | Visa",
+      "description": "Discover Visa personal payment solutions, secure transactions, travel support, cards and rewards designed to bring more value to your everyday experiences.\n",
       "seo": {
-        "title": "Visa, a trusted leader in digital payments | Visa",
-        "metaDescription": "",
-        "h1Count": 2,
-        "h2Count": 15,
-        "images": 9,
+        "title": "Access payment solutions, security, and card benefits | Visa",
+        "metaDescription": "Discover Visa personal payment solutions, secure transactions, travel support, cards and rewards designed to bring more value to your everyday experiences.\n",
+        "h1Count": 1,
+        "h2Count": 22,
+        "images": 22,
         "imagesWithoutAlt": 0,
-        "links": 92,
-        "canonical": "https://www.visa.ca/en_CA",
-        "ogTitle": "",
+        "links": 50,
+        "canonical": "https://www.visa.com/en-us",
+        "ogTitle": "Visa, a trusted leader in digital payments",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 7,
-        "ariaLandmarks": 3
+        "formLabels": 5,
+        "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 45,
-        "stylesheets": 10,
+        "scripts": 34,
+        "stylesheets": 50,
         "iframes": 1
       },
       "security": {
@@ -375,15 +327,15 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2297,
-        "headings": 18
+        "wordCount": 4885,
+        "headings": 30
       },
-      "scrapedAt": "2026-12-19T01:02:00.567Z",
-      "hash": "0548e92996b92036fc07cc0abbdf9612",
+      "scrapedAt": "2026-12-19T07:29:44.138Z",
+      "hash": "8f4c3a325b4208529a2b4ae2bc344b4b",
       "scores": {
         "accessibility": 100,
-        "seo": 85,
-        "performance": 80,
+        "seo": 100,
+        "performance": 65,
         "security": 100,
         "overall": 91
       }
@@ -401,9 +353,9 @@
         "metaDescription": "Shop Walmart.com today for Every Day Low Prices. Join Walmart+ for unlimited free delivery from your store & free shipping with no order minimum. Start your free 30-day trial now!",
         "h1Count": 1,
         "h2Count": 1,
-        "images": 53,
+        "images": 52,
         "imagesWithoutAlt": 0,
-        "links": 120,
+        "links": 121,
         "canonical": "https://www.walmart.com/",
         "ogTitle": "Walmart | Save Money. Live better.",
         "schemaOrg": true
@@ -414,20 +366,20 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 276,
+        "scripts": 191,
         "stylesheets": 1,
-        "iframes": 3
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1801,
-        "headings": 9
+        "wordCount": 2098,
+        "headings": 2
       },
-      "scrapedAt": "2026-12-19T01:02:02.930Z",
-      "hash": "d24f3b73fff6071a8b7d8602f178781b",
+      "scrapedAt": "2026-12-19T07:29:46.222Z",
+      "hash": "ebb0266ef874af00c67efbabfa876a3e",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -449,8 +401,8 @@
         "metaDescription": "UnitedHealth Group helps people live healthier lives and helps make the health system work better for everyone.",
         "h1Count": 0,
         "h2Count": 4,
-        "images": 24,
-        "imagesWithoutAlt": 1,
+        "images": 27,
+        "imagesWithoutAlt": 3,
         "links": 139,
         "canonical": "https://www.unitedhealthgroup.com",
         "ogTitle": "UnitedHealth Group",
@@ -458,11 +410,11 @@
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 9,
+        "formLabels": 8,
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 57,
+        "scripts": 59,
         "stylesheets": 6,
         "iframes": 1
       },
@@ -471,17 +423,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4401,
+        "wordCount": 4517,
         "headings": 20
       },
-      "scrapedAt": "2026-12-19T01:02:05.129Z",
-      "hash": "955e4bf0a3a92dd115e3a45b576fccdd",
+      "scrapedAt": "2026-12-19T07:29:48.082Z",
+      "hash": "674b225350094dc29c8105fb7f9b6cca",
       "scores": {
-        "accessibility": 75,
+        "accessibility": 65,
         "seo": 85,
         "performance": 80,
         "security": 100,
-        "overall": 85
+        "overall": 83
       }
     },
     {
@@ -522,7 +474,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:06.826Z",
+      "scrapedAt": "2026-12-19T07:29:49.657Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -547,7 +499,7 @@
         "h2Count": 3,
         "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 147,
+        "links": 158,
         "canonical": "https://www.meta.com/about/",
         "ogTitle": "About Meta | Our Company, Mission, Apps & Products",
         "schemaOrg": true
@@ -567,11 +519,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1488,
+        "wordCount": 1581,
         "headings": 10
       },
-      "scrapedAt": "2026-12-19T01:02:09.595Z",
-      "hash": "eb05835fe018c8beb2924c6ba7de10f3",
+      "scrapedAt": "2026-12-19T07:29:52.141Z",
+      "hash": "5b5d80243cafbdbf11b3dd32fbe0960e",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -586,16 +538,16 @@
       "type": "enterprise",
       "region": "us",
       "category": "entertainment",
-      "title": "Netflix Canada - Watch TV Shows Online, Watch Movies OnlineBack ButtonFilter Button",
+      "title": "Netflix - Watch TV Shows Online, Watch Movies OnlineBack ButtonFilter Button",
       "description": "Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more.",
       "seo": {
-        "title": "Netflix Canada - Watch TV Shows Online, Watch Movies OnlineBack ButtonFilter Button",
+        "title": "Netflix - Watch TV Shows Online, Watch Movies OnlineBack ButtonFilter Button",
         "metaDescription": "Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more.",
         "h1Count": 1,
         "h2Count": 5,
         "images": 4,
         "imagesWithoutAlt": 1,
-        "links": 29,
+        "links": 30,
         "canonical": "",
         "ogTitle": "",
         "schemaOrg": false
@@ -615,11 +567,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1575,
+        "wordCount": 1545,
         "headings": 30
       },
-      "scrapedAt": "2026-12-19T01:02:12.870Z",
-      "hash": "873d681d84236d34c8ac7284d6ec38c7",
+      "scrapedAt": "2026-12-19T07:29:54.441Z",
+      "hash": "8deabcc085a7b02d208e1b17d2113ea3",
       "scores": {
         "accessibility": 95,
         "seo": 85,
@@ -666,7 +618,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:14.596Z",
+      "scrapedAt": "2026-12-19T07:29:56.030Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -714,7 +666,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:16.254Z",
+      "scrapedAt": "2026-12-19T07:29:57.599Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -762,7 +714,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:18.059Z",
+      "scrapedAt": "2026-12-19T07:29:59.191Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -787,7 +739,7 @@
         "h2Count": 7,
         "images": 52,
         "imagesWithoutAlt": 15,
-        "links": 166,
+        "links": 167,
         "canonical": "https://www.siemens.com/en-us/",
         "ogTitle": "Siemens home ",
         "schemaOrg": true
@@ -807,11 +759,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4216,
+        "wordCount": 4218,
         "headings": 36
       },
-      "scrapedAt": "2026-12-19T01:02:20.788Z",
-      "hash": "ed317160960b3e32f82ae3ba700a4ee2",
+      "scrapedAt": "2026-12-19T07:30:01.309Z",
+      "hash": "dd9e1695dd21cb40a2e8d60e055aa098",
       "scores": {
         "accessibility": 70,
         "seo": 100,
@@ -826,46 +778,46 @@
       "type": "enterprise",
       "region": "eu",
       "category": "finance",
-      "title": "Insurance and Asset Management worldwide | AllianzBack ButtonSearch IconFilter Icon",
-      "description": "As an international financial services provider, Allianz offers worldwide products and solutions in insurance and asset management.",
+      "title": "Just a moment...",
+      "description": "",
       "seo": {
-        "title": "Insurance and Asset Management worldwide | AllianzBack ButtonSearch IconFilter Icon",
-        "metaDescription": "As an international financial services provider, Allianz offers worldwide products and solutions in insurance and asset management.",
+        "title": "Just a moment...",
+        "metaDescription": "",
         "h1Count": 1,
-        "h2Count": 16,
-        "images": 24,
+        "h2Count": 2,
+        "images": 1,
         "imagesWithoutAlt": 0,
-        "links": 210,
-        "canonical": "https://www.allianz.com/en.html",
-        "ogTitle": "Insurance and Asset Management worldwide",
+        "links": 2,
+        "canonical": "",
+        "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 8,
-        "ariaLandmarks": 1
+        "formLabels": 0,
+        "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 20,
-        "stylesheets": 17,
-        "iframes": 3
+        "scripts": 3,
+        "stylesheets": 0,
+        "iframes": 0
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2017,
-        "headings": 37
+        "wordCount": 109,
+        "headings": 3
       },
-      "scrapedAt": "2026-12-19T01:02:23.132Z",
-      "hash": "38087fc96e01a023dae8c4de9b9114e5",
+      "scrapedAt": "2026-12-19T07:30:02.937Z",
+      "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
-        "seo": 95,
-        "performance": 85,
+        "seo": 70,
+        "performance": 100,
         "security": 100,
-        "overall": 95
+        "overall": 93
       }
     },
     {
@@ -874,46 +826,46 @@
       "type": "enterprise",
       "region": "eu",
       "category": "automotive",
-      "title": "BMW Canada: BMW Official Website | Sports Cars | Convertibles",
-      "description": "BMW Canada's official site: Shop and compare BMW models, customize your BMW, book a test drive, and explore offers and financing options.",
+      "title": "No title",
+      "description": "",
       "seo": {
-        "title": "BMW Canada: BMW Official Website | Sports Cars | Convertibles",
-        "metaDescription": "BMW Canada's official site: Shop and compare BMW models, customize your BMW, book a test drive, and explore offers and financing options.",
-        "h1Count": 1,
-        "h2Count": 7,
-        "images": 16,
-        "imagesWithoutAlt": 1,
-        "links": 229,
-        "canonical": "https://www.bmw.ca/en/home.html",
+        "title": "",
+        "metaDescription": "",
+        "h1Count": 0,
+        "h2Count": 0,
+        "images": 0,
+        "imagesWithoutAlt": 0,
+        "links": 0,
+        "canonical": "",
         "ogTitle": "",
-        "schemaOrg": true
+        "schemaOrg": false
       },
       "accessibility": {
-        "hasLangAttr": true,
+        "hasLangAttr": false,
         "formLabels": 0,
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 56,
-        "stylesheets": 8,
-        "iframes": 1
+        "scripts": 0,
+        "stylesheets": 0,
+        "iframes": 0
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 33857,
-        "headings": 32
+        "wordCount": 0,
+        "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:02:26.317Z",
-      "hash": "6678c642bfee45c7c47734efd2daa8b4",
+      "scrapedAt": "2026-12-19T07:30:05.285Z",
+      "hash": "d3e5c4fd7ac6700e59694e509b6a20fd",
       "scores": {
-        "accessibility": 75,
-        "seo": 100,
-        "performance": 80,
+        "accessibility": 70,
+        "seo": 35,
+        "performance": 100,
         "security": 100,
-        "overall": 89
+        "overall": 76
       }
     },
     {
@@ -954,7 +906,7 @@
         "wordCount": 334,
         "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:02:29.025Z",
+      "scrapedAt": "2026-12-19T07:30:07.230Z",
       "hash": "34b47970ed6590d8d15c4c05c056086a",
       "scores": {
         "accessibility": 80,
@@ -970,18 +922,18 @@
       "type": "enterprise",
       "region": "eu",
       "category": "automotive",
-      "title": "Volkswagen Canada | Découvrez nos VUS et des voituresVolkswagenOuvrir le lien externe",
-      "description": "Bienvenue chez Volkswagen Canada. Découvrez nos nouveaux véhicules et les offres sur nos modèles, Trouvez un concessionnaire Volkswagen près de chez vous.",
+      "title": "Startseite | Volkswagen DeutschlandZur Volkswagen Startseite",
+      "description": "Willkommen bei Volkswagen. Erfahren Sie alles über die Marke, Modelle, Angebote, allgemeine Infos, bis zum Trendthema Elektromobilität.\n",
       "seo": {
-        "title": "Volkswagen Canada | Découvrez nos VUS et des voituresVolkswagenOuvrir le lien externe",
-        "metaDescription": "Bienvenue chez Volkswagen Canada. Découvrez nos nouveaux véhicules et les offres sur nos modèles, Trouvez un concessionnaire Volkswagen près de chez vous.",
+        "title": "Startseite | Volkswagen DeutschlandZur Volkswagen Startseite",
+        "metaDescription": "Willkommen bei Volkswagen. Erfahren Sie alles über die Marke, Modelle, Angebote, allgemeine Infos, bis zum Trendthema Elektromobilität.\n",
         "h1Count": 5,
-        "h2Count": 10,
-        "images": 29,
+        "h2Count": 6,
+        "images": 12,
         "imagesWithoutAlt": 0,
-        "links": 160,
-        "canonical": "https://www.vw.ca/fr.html",
-        "ogTitle": "Volkswagen Canada | Découvrez nos VUS et des voitures",
+        "links": 206,
+        "canonical": "https://www.volkswagen.de/de.html",
+        "ogTitle": "Startseite | Volkswagen Deutschland",
         "schemaOrg": true
       },
       "accessibility": {
@@ -990,7 +942,7 @@
         "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 24,
+        "scripts": 25,
         "stylesheets": 1,
         "iframes": 0
       },
@@ -999,11 +951,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 10991,
-        "headings": 40
+        "wordCount": 4745,
+        "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:02:31.739Z",
-      "hash": "8880a5634f1115c811f2c29e3b976cf5",
+      "scrapedAt": "2026-12-19T07:30:09.175Z",
+      "hash": "85c52b77c404875f3af5c41c1dc2e219",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1047,11 +999,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 5139,
+        "wordCount": 5074,
         "headings": 32
       },
-      "scrapedAt": "2026-12-19T01:02:34.429Z",
-      "hash": "34fd7496ae1959d586556ecc95b505a2",
+      "scrapedAt": "2026-12-19T07:30:11.410Z",
+      "hash": "197a47eecbf75d12134e8df7925f73e6",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1098,7 +1050,7 @@
         "wordCount": 141,
         "headings": 10
       },
-      "scrapedAt": "2026-12-19T01:02:36.233Z",
+      "scrapedAt": "2026-12-19T07:30:13.062Z",
       "hash": "5dbc4dde68b4da8a68e675d48d4a14f1",
       "scores": {
         "accessibility": 70,
@@ -1146,7 +1098,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-19T01:02:37.875Z",
+      "scrapedAt": "2026-12-19T07:30:14.683Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1194,7 +1146,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:39.600Z",
+      "scrapedAt": "2026-12-19T07:30:16.282Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -1239,11 +1191,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 10321,
+        "wordCount": 10310,
         "headings": 38
       },
-      "scrapedAt": "2026-12-19T01:02:41.731Z",
-      "hash": "48994854209df0c83bf0445f1dffd331",
+      "scrapedAt": "2026-12-19T07:30:18.350Z",
+      "hash": "d993891358849db2e77fb74c6f67ee1a",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1290,7 +1242,7 @@
         "wordCount": 1407,
         "headings": 53
       },
-      "scrapedAt": "2026-12-19T01:02:44.090Z",
+      "scrapedAt": "2026-12-19T07:30:20.199Z",
       "hash": "cdcd760e950ad1f0884b80fb28df348d",
       "scores": {
         "accessibility": 100,
@@ -1306,46 +1258,46 @@
       "type": "enterprise",
       "region": "eu",
       "category": "energy",
-      "title": "Just a moment...",
-      "description": "",
+      "title": "TotalEnergies - integrated multi-energy company | TotalEnergies.com",
+      "description": "TotalEnergies is a global integrated energy company that produces and markets energies: oil and biofuels, natural gas and green gases, renewables and electricity.",
       "seo": {
-        "title": "Just a moment...",
-        "metaDescription": "",
-        "h1Count": 1,
-        "h2Count": 2,
-        "images": 1,
+        "title": "TotalEnergies - integrated multi-energy company | TotalEnergies.com",
+        "metaDescription": "TotalEnergies is a global integrated energy company that produces and markets energies: oil and biofuels, natural gas and green gases, renewables and electricity.",
+        "h1Count": 2,
+        "h2Count": 13,
+        "images": 42,
         "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "",
-        "ogTitle": "",
+        "links": 146,
+        "canonical": "https://totalenergies.com/",
+        "ogTitle": "TotalEnergies - integrated multi-energy company | TotalEnergies.com",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 2
+        "formLabels": 2,
+        "ariaLandmarks": 8
       },
       "performance": {
-        "scripts": 3,
-        "stylesheets": 0,
-        "iframes": 0
+        "scripts": 12,
+        "stylesheets": 2,
+        "iframes": 1
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 109,
-        "headings": 3
+        "wordCount": 1075,
+        "headings": 21
       },
-      "scrapedAt": "2026-12-19T01:02:46.585Z",
-      "hash": "1bb1eff565570f0c355fdf728042bbc1",
+      "scrapedAt": "2026-12-19T07:30:22.248Z",
+      "hash": "7e88a115d963768c3afb33ff80a2b789",
       "scores": {
         "accessibility": 100,
-        "seo": 70,
+        "seo": 95,
         "performance": 100,
         "security": 100,
-        "overall": 93
+        "overall": 99
       }
     },
     {
@@ -1386,7 +1338,7 @@
         "wordCount": 1765,
         "headings": 63
       },
-      "scrapedAt": "2026-12-19T01:02:48.764Z",
+      "scrapedAt": "2026-12-19T07:30:24.357Z",
       "hash": "6918556ff0f2f14b80c9691e48e19f21",
       "scores": {
         "accessibility": 100,
@@ -1434,7 +1386,7 @@
         "wordCount": 5111,
         "headings": 12
       },
-      "scrapedAt": "2026-12-19T01:02:51.148Z",
+      "scrapedAt": "2026-12-19T07:30:26.537Z",
       "hash": "4a3c006bd6801ed3e6a2c6e305fc4c27",
       "scores": {
         "accessibility": 100,
@@ -1482,7 +1434,7 @@
         "wordCount": 266,
         "headings": 2
       },
-      "scrapedAt": "2026-12-19T01:02:52.949Z",
+      "scrapedAt": "2026-12-19T07:30:28.293Z",
       "hash": "555aeccff920a7ebe66c6fdfe28ee98e",
       "scores": {
         "accessibility": 80,
@@ -1498,46 +1450,46 @@
       "type": "ngo",
       "region": "international",
       "category": "environment",
-      "title": "WWF | (WWF) Endangered Species ConservationBack ButtonSearch IconFilter Icon",
-      "description": "World Wildlife Fund - The leading organization in wildlife conservation and endangered species. Learn how you can help WWF make a difference.",
+      "title": "Just a moment...",
+      "description": "",
       "seo": {
-        "title": "WWF | (WWF) Endangered Species ConservationBack ButtonSearch IconFilter Icon",
-        "metaDescription": "World Wildlife Fund - The leading organization in wildlife conservation and endangered species. Learn how you can help WWF make a difference.",
-        "h1Count": 0,
-        "h2Count": 11,
-        "images": 19,
+        "title": "Just a moment...",
+        "metaDescription": "",
+        "h1Count": 1,
+        "h2Count": 2,
+        "images": 1,
         "imagesWithoutAlt": 0,
-        "links": 168,
-        "canonical": "https://www.worldwildlife.org/",
-        "ogTitle": "WWF - Endangered Species Conservation | World Wildlife Fund",
-        "schemaOrg": true
+        "links": 2,
+        "canonical": "",
+        "ogTitle": "",
+        "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 15,
-        "ariaLandmarks": 0
+        "formLabels": 0,
+        "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 13,
-        "stylesheets": 1,
-        "iframes": 1
+        "scripts": 3,
+        "stylesheets": 0,
+        "iframes": 0
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2138,
-        "headings": 29
+        "wordCount": 109,
+        "headings": 3
       },
-      "scrapedAt": "2026-12-19T01:02:54.785Z",
-      "hash": "b28171e6c4d85402eddd6faa31ebcf6e",
+      "scrapedAt": "2026-12-19T07:30:29.927Z",
+      "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
-        "accessibility": 80,
-        "seo": 85,
+        "accessibility": 100,
+        "seo": 70,
         "performance": 100,
         "security": 100,
-        "overall": 91
+        "overall": 93
       }
     },
     {
@@ -1578,7 +1530,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:02:56.427Z",
+      "scrapedAt": "2026-12-19T07:30:31.501Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -1601,7 +1553,7 @@
         "metaDescription": "Médecins Sans Frontières/Doctors Without Borders (MSF) treats people where the need is greatest. We are an international medical humanitarian organisation. We",
         "h1Count": 1,
         "h2Count": 8,
-        "images": 26,
+        "images": 25,
         "imagesWithoutAlt": 1,
         "links": 163,
         "canonical": "https://www.doctorswithoutborders.org/",
@@ -1614,20 +1566,20 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 102,
-        "stylesheets": 9,
-        "iframes": 5
+        "scripts": 110,
+        "stylesheets": 10,
+        "iframes": 7
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1524,
+        "wordCount": 1621,
         "headings": 17
       },
-      "scrapedAt": "2026-12-19T01:02:58.532Z",
-      "hash": "ed8e1a382eebc2f514601c2d42e7ecc9",
+      "scrapedAt": "2026-12-19T07:30:33.521Z",
+      "hash": "75c21ddd74d49a9d91c68fd4978e70a6",
       "scores": {
         "accessibility": 95,
         "seo": 100,
@@ -1674,7 +1626,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-19T01:03:00.352Z",
+      "scrapedAt": "2026-12-19T07:30:35.203Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1722,7 +1674,7 @@
         "wordCount": 5747,
         "headings": 143
       },
-      "scrapedAt": "2026-12-19T01:03:02.255Z",
+      "scrapedAt": "2026-12-19T07:30:37.109Z",
       "hash": "1d03eb1c844ea270d66ca54e1ce773b7",
       "scores": {
         "accessibility": 100,
@@ -1738,43 +1690,43 @@
       "type": "ngo",
       "region": "international",
       "category": "poverty",
-      "title": "The future is equal | Oxfam InternationalOxfam Internationalicon-searchicon-searchworld-mapsocial-facebooksocial-twittersocial-youtubesocial-instagramOxfam International",
-      "description": "Oxfam is an international confederation of 21 NGOs working with partners in over 90 countries to end the injustices that cause poverty.",
+      "title": "Oxfam - Fighting Inequality to End Poverty & Injustice | OxfamOxfamOxfamOxfam",
+      "description": "Oxfam is a global organization that fights inequality to end poverty and injustice. Join us and let’s build a more equal future—together.",
       "seo": {
-        "title": "The future is equal | Oxfam InternationalOxfam Internationalicon-searchicon-searchworld-mapsocial-facebooksocial-twittersocial-youtubesocial-instagramOxfam International",
-        "metaDescription": "Oxfam is an international confederation of 21 NGOs working with partners in over 90 countries to end the injustices that cause poverty.",
-        "h1Count": 0,
-        "h2Count": 10,
-        "images": 6,
-        "imagesWithoutAlt": 0,
-        "links": 91,
-        "canonical": "https://www.oxfam.org/en",
-        "ogTitle": "Oxfam International",
+        "title": "Oxfam - Fighting Inequality to End Poverty & Injustice | OxfamOxfamOxfamOxfam",
+        "metaDescription": "Oxfam is a global organization that fights inequality to end poverty and injustice. Join us and let’s build a more equal future—together.",
+        "h1Count": 1,
+        "h2Count": 12,
+        "images": 26,
+        "imagesWithoutAlt": 3,
+        "links": 244,
+        "canonical": "https://www.oxfamamerica.org/",
+        "ogTitle": "Oxfam America",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 4,
-        "ariaLandmarks": 3
+        "formLabels": 11,
+        "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 22,
-        "stylesheets": 4,
-        "iframes": 1
+        "scripts": 82,
+        "stylesheets": 3,
+        "iframes": 4
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 948,
-        "headings": 21
+        "wordCount": 2356,
+        "headings": 28
       },
-      "scrapedAt": "2026-12-19T01:03:04.848Z",
-      "hash": "be21f307cddd168aa86943aac8ee7ce9",
+      "scrapedAt": "2026-12-19T07:30:39.819Z",
+      "hash": "888e30495ab89c8f48963a852f56b539",
       "scores": {
-        "accessibility": 100,
-        "seo": 85,
+        "accessibility": 85,
+        "seo": 100,
         "performance": 80,
         "security": 100,
         "overall": 91
@@ -1808,7 +1760,7 @@
       "performance": {
         "scripts": 48,
         "stylesheets": 9,
-        "iframes": 3
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
@@ -1818,8 +1770,8 @@
         "wordCount": 1599,
         "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:03:06.784Z",
-      "hash": "2506b8fa994b9ef2df9f9f1c2dc26f63",
+      "scrapedAt": "2026-12-19T07:30:41.643Z",
+      "hash": "d1c46fabdc1c753f5fa7fa97f17dda8d",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1866,7 +1818,7 @@
         "wordCount": 1364,
         "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:03:09.004Z",
+      "scrapedAt": "2026-12-19T07:30:43.693Z",
       "hash": "c6c24a60d20b20d78b9d41a5257a5f55",
       "scores": {
         "accessibility": 100,
@@ -1911,11 +1863,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1588,
+        "wordCount": 1584,
         "headings": 21
       },
-      "scrapedAt": "2026-12-19T01:03:11.376Z",
-      "hash": "7f97ab4e723c4681a39edbbaf81ea502",
+      "scrapedAt": "2026-12-19T07:30:45.789Z",
+      "hash": "fb2d0f7154953902d771c539b98127be",
       "scores": {
         "accessibility": 95,
         "seo": 80,
@@ -1930,40 +1882,40 @@
       "type": "ngo",
       "region": "international",
       "category": "environment",
-      "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
+      "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
       "description": "",
       "seo": {
-        "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
+        "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
         "metaDescription": "",
         "h1Count": 1,
-        "h2Count": 11,
-        "images": 18,
+        "h2Count": 10,
+        "images": 19,
         "imagesWithoutAlt": 0,
-        "links": 137,
+        "links": 139,
         "canonical": "https://www.nrdc.org/",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 54,
+        "formLabels": 45,
         "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 54,
-        "stylesheets": 20,
-        "iframes": 3
+        "scripts": 102,
+        "stylesheets": 21,
+        "iframes": 6
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2987,
-        "headings": 38
+        "wordCount": 2353,
+        "headings": 29
       },
-      "scrapedAt": "2026-12-19T01:03:13.705Z",
-      "hash": "a1ee81cc2fe10a448b7acc47b5003144",
+      "scrapedAt": "2026-12-19T07:30:47.803Z",
+      "hash": "40a3f8c1662cc28383a2f51cc0b27d5f",
       "scores": {
         "accessibility": 100,
         "seo": 80,
@@ -1987,7 +1939,7 @@
         "h2Count": 13,
         "images": 35,
         "imagesWithoutAlt": 0,
-        "links": 137,
+        "links": 139,
         "canonical": "https://www.nature.org/en-us/",
         "ogTitle": "The Nature Conservancy",
         "schemaOrg": false
@@ -1998,7 +1950,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 65,
+        "scripts": 66,
         "stylesheets": 8,
         "iframes": 4
       },
@@ -2007,11 +1959,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2187,
+        "wordCount": 2205,
         "headings": 40
       },
-      "scrapedAt": "2026-12-19T01:03:16.085Z",
-      "hash": "08b797624c7b366aff77cfaeccb9c23d",
+      "scrapedAt": "2026-12-19T07:30:50.102Z",
+      "hash": "4032ef63bfed2a7ba185fbffd44ba491",
       "scores": {
         "accessibility": 80,
         "seo": 95,
@@ -2058,7 +2010,7 @@
         "wordCount": 4697,
         "headings": 28
       },
-      "scrapedAt": "2026-12-19T01:03:17.941Z",
+      "scrapedAt": "2026-12-19T07:30:51.947Z",
       "hash": "1ea602bb7d601c104d6da126853cc740",
       "scores": {
         "accessibility": 80,
@@ -2074,46 +2026,46 @@
       "type": "ngo",
       "region": "international",
       "category": "environment",
-      "title": "Environmental Defense Fund - Finding the ways that workMagnifying GlassTwitterLinkedInInstagramFacebookTikTok",
-      "description": "We're an environmental organization creating lasting solutions to our biggest environmental issues — climate change, air pollution and more.",
+      "title": "Environmental Defense Fund - Finding the ways that work | EDFMagnifying GlassTwitterLinkedInInstagramFacebookTikTok",
+      "description": "We're a global environmental organization driving game-changing solutions to our biggest environmental issues like climate change, air pollution and more.",
       "seo": {
-        "title": "Environmental Defense Fund - Finding the ways that workMagnifying GlassTwitterLinkedInInstagramFacebookTikTok",
-        "metaDescription": "We're an environmental organization creating lasting solutions to our biggest environmental issues — climate change, air pollution and more.",
+        "title": "Environmental Defense Fund - Finding the ways that work | EDFMagnifying GlassTwitterLinkedInInstagramFacebookTikTok",
+        "metaDescription": "We're a global environmental organization driving game-changing solutions to our biggest environmental issues like climate change, air pollution and more.",
         "h1Count": 1,
-        "h2Count": 6,
-        "images": 63,
-        "imagesWithoutAlt": 2,
-        "links": 132,
+        "h2Count": 8,
+        "images": 29,
+        "imagesWithoutAlt": 0,
+        "links": 127,
         "canonical": "https://www.edf.org/",
         "ogTitle": "Environmental Defense Fund - Finding the ways that work",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
+        "formLabels": 1,
         "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 29,
-        "stylesheets": 6,
-        "iframes": 2
+        "scripts": 27,
+        "stylesheets": 7,
+        "iframes": 0
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2024,
-        "headings": 26
+        "wordCount": 2220,
+        "headings": 28
       },
-      "scrapedAt": "2026-12-19T01:03:20.345Z",
-      "hash": "fc8bbca487b655b007db68a4485f87e6",
+      "scrapedAt": "2026-12-19T07:30:53.770Z",
+      "hash": "623296484a19d817baf282f8cbd08773",
       "scores": {
-        "accessibility": 90,
+        "accessibility": 100,
         "seo": 95,
         "performance": 80,
         "security": 100,
-        "overall": 91
+        "overall": 94
       }
     },
     {
@@ -2154,7 +2106,7 @@
         "wordCount": 21553,
         "headings": 31
       },
-      "scrapedAt": "2026-12-19T01:03:23.078Z",
+      "scrapedAt": "2026-12-19T07:30:56.475Z",
       "hash": "fab2a8748b0739fabe0b129cd217f25e",
       "scores": {
         "accessibility": 100,
@@ -2177,8 +2129,8 @@
         "metaDescription": "Ocean Conservancy is a US-based organization that works globally to protect the ocean. Together, we are securing a healthy ocean and a thriving planet, forever and for everyone.",
         "h1Count": 1,
         "h2Count": 8,
-        "images": 49,
-        "imagesWithoutAlt": 7,
+        "images": 52,
+        "imagesWithoutAlt": 9,
         "links": 90,
         "canonical": "https://oceanconservancy.org/",
         "ogTitle": "Homepage",
@@ -2190,7 +2142,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 69,
+        "scripts": 81,
         "stylesheets": 16,
         "iframes": 4
       },
@@ -2199,11 +2151,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1105,
+        "wordCount": 1205,
         "headings": 25
       },
-      "scrapedAt": "2026-12-19T01:03:25.245Z",
-      "hash": "3eab32e8e9c4ab11029c54c3d9382ca0",
+      "scrapedAt": "2026-12-19T07:30:59.019Z",
+      "hash": "ddcbd2b55ed1470849b5eacc2c0fc758",
       "scores": {
         "accessibility": 50,
         "seo": 100,
@@ -2218,40 +2170,40 @@
       "type": "ngo",
       "region": "international",
       "category": "climate",
-      "title": "Canada — 350.org",
-      "description": "350.org is turning the page on the fossil fuel industry and building a clean, just future by connecting powerful grassroots climate movements around the world.",
+      "title": "350 - Let's build a world free of fossil fuels — 350.org",
+      "description": "350 is a global, people-led movement. We tackle climate change by ending fossil fuels and powering safe, affordable and clean energy for all. Join us!",
       "seo": {
-        "title": "Canada — 350.org",
-        "metaDescription": "350.org is turning the page on the fossil fuel industry and building a clean, just future by connecting powerful grassroots climate movements around the world.",
+        "title": "350 - Let's build a world free of fossil fuels — 350.org",
+        "metaDescription": "350 is a global, people-led movement. We tackle climate change by ending fossil fuels and powering safe, affordable and clean energy for all. Join us!",
         "h1Count": 1,
         "h2Count": 7,
-        "images": 15,
+        "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 55,
-        "canonical": "https://350.org/canada/",
-        "ogTitle": "Canada",
+        "links": 101,
+        "canonical": "https://350.org/",
+        "ogTitle": "350 - Let's build a world free of fossil fuels",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
+        "formLabels": 4,
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 37,
+        "scripts": 65,
         "stylesheets": 1,
-        "iframes": 3
+        "iframes": 5
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1194,
-        "headings": 16
+        "wordCount": 9064,
+        "headings": 20
       },
-      "scrapedAt": "2026-12-19T01:03:28.842Z",
-      "hash": "341558c901b6c622180be5e3d191bb2e",
+      "scrapedAt": "2026-12-19T07:31:01.054Z",
+      "hash": "4a538fb06818e6442b371097f2aceece",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -2298,7 +2250,7 @@
         "wordCount": 351,
         "headings": 9
       },
-      "scrapedAt": "2026-12-19T01:03:31.108Z",
+      "scrapedAt": "2026-12-19T07:31:02.916Z",
       "hash": "f3e2c3287199a79c331efb1243dba3a2",
       "scores": {
         "accessibility": 90,
@@ -2334,7 +2286,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 39,
+        "scripts": 40,
         "stylesheets": 21,
         "iframes": 5
       },
@@ -2343,11 +2295,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1880,
+        "wordCount": 1922,
         "headings": 20
       },
-      "scrapedAt": "2026-12-19T01:03:33.204Z",
-      "hash": "99f49715fbdcec9268b96d061e62e10b",
+      "scrapedAt": "2026-12-19T07:31:04.730Z",
+      "hash": "de33e4f4c2a46f25b70d1c8dd2b8709b",
       "scores": {
         "accessibility": 60,
         "seo": 100,
@@ -2368,10 +2320,10 @@
         "title": "Official Apple Support",
         "metaDescription": "Learn more about popular features and topics, and find resources that will help you with all of your Apple products. ",
         "h1Count": 1,
-        "h2Count": 42,
+        "h2Count": 41,
         "images": 16,
         "imagesWithoutAlt": 0,
-        "links": 290,
+        "links": 285,
         "canonical": "https://support.apple.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -2391,11 +2343,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2816,
-        "headings": 49
+        "wordCount": 2773,
+        "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:03:35.195Z",
-      "hash": "2834bc98dc02a5e72a851b2aebc146eb",
+      "scrapedAt": "2026-12-19T07:31:06.485Z",
+      "hash": "bcd535e1387b4c3d8197bc3ef264f21d",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2416,10 +2368,10 @@
         "title": "Official Apple Support",
         "metaDescription": "Learn more about popular features and topics, and find resources that will help you with all of your Apple products. ",
         "h1Count": 1,
-        "h2Count": 42,
+        "h2Count": 41,
         "images": 16,
         "imagesWithoutAlt": 0,
-        "links": 290,
+        "links": 285,
         "canonical": "https://support.apple.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -2439,11 +2391,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2816,
-        "headings": 49
+        "wordCount": 2773,
+        "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:03:37.216Z",
-      "hash": "2834bc98dc02a5e72a851b2aebc146eb",
+      "scrapedAt": "2026-12-19T07:31:08.288Z",
+      "hash": "bcd535e1387b4c3d8197bc3ef264f21d",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2467,7 +2419,7 @@
         "h2Count": 35,
         "images": 2,
         "imagesWithoutAlt": 0,
-        "links": 220,
+        "links": 240,
         "canonical": "https://checkcoverage.apple.com",
         "ogTitle": "",
         "schemaOrg": false
@@ -2478,7 +2430,7 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 17,
+        "scripts": 20,
         "stylesheets": 16,
         "iframes": 0
       },
@@ -2487,11 +2439,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3536,
+        "wordCount": 3532,
         "headings": 36
       },
-      "scrapedAt": "2026-12-19T01:03:39.253Z",
-      "hash": "e9fb9f7dd7377fef81ec70875e565126",
+      "scrapedAt": "2026-12-19T07:31:10.135Z",
+      "hash": "c0dbc1749ff6bbbf2144a4eee4231900",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -2538,7 +2490,7 @@
         "wordCount": 30,
         "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:03:41.445Z",
+      "scrapedAt": "2026-12-19T07:31:11.924Z",
       "hash": "52979af8c894cf046ce27bbdb0405435",
       "scores": {
         "accessibility": 100,
@@ -2583,11 +2535,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1133,
+        "wordCount": 1154,
         "headings": 24
       },
-      "scrapedAt": "2026-12-19T01:03:43.314Z",
-      "hash": "39ea9f33fe8fab5dfc7ecc78946926dd",
+      "scrapedAt": "2026-12-19T07:31:13.688Z",
+      "hash": "457b01d64363041fdb6f27bc4b92ca15",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -2631,11 +2583,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2305,
+        "wordCount": 2293,
         "headings": 52
       },
-      "scrapedAt": "2026-12-19T01:03:50.176Z",
-      "hash": "79a7230c637b8a9b0515058e47c49f68",
+      "scrapedAt": "2026-12-19T07:31:18.875Z",
+      "hash": "2ed2d1beb380fed0ead6694a48d488cb",
       "scores": {
         "accessibility": 80,
         "seo": 70,
@@ -2659,7 +2611,7 @@
         "h2Count": 48,
         "images": 287,
         "imagesWithoutAlt": 0,
-        "links": 580,
+        "links": 579,
         "canonical": "https://www.apple.com/apple-fitness-plus/",
         "ogTitle": "Apple Fitness+",
         "schemaOrg": true
@@ -2671,7 +2623,7 @@
       },
       "performance": {
         "scripts": 19,
-        "stylesheets": 8,
+        "stylesheets": 7,
         "iframes": 0
       },
       "security": {
@@ -2679,11 +2631,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 11062,
+        "wordCount": 11036,
         "headings": 85
       },
-      "scrapedAt": "2026-12-19T01:03:52.753Z",
-      "hash": "257550a8b37d33be5231c904ce51a1ea",
+      "scrapedAt": "2026-12-19T07:31:21.064Z",
+      "hash": "79ecfb96d120bf3fbb460d035241ffc0",
       "scores": {
         "accessibility": 100,
         "seo": 85,
@@ -2705,9 +2657,9 @@
         "metaDescription": "",
         "h1Count": 1,
         "h2Count": 17,
-        "images": 632,
+        "images": 716,
         "imagesWithoutAlt": 0,
-        "links": 357,
+        "links": 365,
         "canonical": "https://apps.apple.com/us/iphone/today",
         "ogTitle": "",
         "schemaOrg": false
@@ -2727,11 +2679,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1541,
+        "wordCount": 1543,
         "headings": 18
       },
-      "scrapedAt": "2026-12-19T01:03:54.931Z",
-      "hash": "bc9e2a1b5aa755795feb720c68a22b8d",
+      "scrapedAt": "2026-12-19T07:31:23.057Z",
+      "hash": "f49fecd35a3dcc9d27732b199e03617d",
       "scores": {
         "accessibility": 80,
         "seo": 80,
@@ -2746,46 +2698,46 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Manage your Apple Account",
+      "title": "Apple Account: Sign-in and Manage",
       "description": "",
       "seo": {
-        "title": "Manage your Apple Account",
+        "title": "Apple Account: Sign-in and Manage",
         "metaDescription": "",
-        "h1Count": 0,
-        "h2Count": 0,
+        "h1Count": 1,
+        "h2Count": 1,
         "images": 0,
         "imagesWithoutAlt": 0,
-        "links": 0,
+        "links": 29,
         "canonical": "",
         "ogTitle": "Apple Account",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 0
+        "formLabels": 2,
+        "ariaLandmarks": 1
       },
       "performance": {
         "scripts": 10,
         "stylesheets": 5,
-        "iframes": 0
+        "iframes": 1
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 7186,
-        "headings": 0
+        "wordCount": 7536,
+        "headings": 4
       },
-      "scrapedAt": "2026-12-19T01:03:58.571Z",
-      "hash": "6d2333790b57f139f57cb6c7c34437d7",
+      "scrapedAt": "2026-12-19T07:31:26.632Z",
+      "hash": "1ce520993404ef5b7cec12fcea953ad4",
       "scores": {
-        "accessibility": 80,
-        "seo": 55,
+        "accessibility": 100,
+        "seo": 70,
         "performance": 100,
         "security": 100,
-        "overall": 84
+        "overall": 93
       }
     },
     {
@@ -2826,7 +2778,7 @@
         "wordCount": 209,
         "headings": 4
       },
-      "scrapedAt": "2026-12-19T01:04:00.642Z",
+      "scrapedAt": "2026-12-19T07:31:28.477Z",
       "hash": "59d6a2fe2819a54eaedab419573c1c64",
       "scores": {
         "accessibility": 75,
@@ -2849,9 +2801,9 @@
         "metaDescription": "Invent with purpose, realize cost savings, and make your organization more efficient with Microsoft Azure’s open and flexible cloud computing platform.",
         "h1Count": 1,
         "h2Count": 15,
-        "images": 113,
+        "images": 115,
         "imagesWithoutAlt": 0,
-        "links": 351,
+        "links": 349,
         "canonical": "https://azure.microsoft.com/en-us",
         "ogTitle": "Cloud Computing Services | Microsoft Azure",
         "schemaOrg": true
@@ -2862,20 +2814,20 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 88,
+        "scripts": 113,
         "stylesheets": 34,
-        "iframes": 1
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2705,
+        "wordCount": 2757,
         "headings": 88
       },
-      "scrapedAt": "2026-12-19T01:04:05.517Z",
-      "hash": "88d23cb6f7ba1b8a150ee4c161ddbb70",
+      "scrapedAt": "2026-12-19T07:31:33.785Z",
+      "hash": "9fb7eecaa716080c0815fce7121f680f",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2899,7 +2851,7 @@
         "h2Count": 4,
         "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 130,
+        "links": 129,
         "canonical": "https://copilot.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -2910,7 +2862,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 36,
+        "scripts": 34,
         "stylesheets": 4,
         "iframes": 0
       },
@@ -2919,11 +2871,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 13435,
+        "wordCount": 12608,
         "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:04:07.753Z",
-      "hash": "e343dfe41c28a9795e52c95c12c4a43f",
+      "scrapedAt": "2026-12-19T07:31:35.661Z",
+      "hash": "ddd1a424430a0dcba29ba2372a1e291a",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2938,17 +2890,17 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "XBOX Official Site (Canada): Play Games Anywhere | XBOXYour Privacy Choices Opt-Out Icon",
-      "description": "Play with XBOX on PC, console & more. Explore Game Pass. Discover thousands of games. Shop controllers, handhelds & consoles. Join players anywhere.",
+      "title": "XBOX Official Site: Play Games Anywhere | XBOXYour Privacy Choices Opt-Out Icon",
+      "description": "Play with XBOX on PC, console, & more. Explore Game Pass. Discover thousands of games. Shop controllers, handhelds, & consoles. Join players anywhere.",
       "seo": {
-        "title": "XBOX Official Site (Canada): Play Games Anywhere | XBOXYour Privacy Choices Opt-Out Icon",
-        "metaDescription": "Play with XBOX on PC, console & more. Explore Game Pass. Discover thousands of games. Shop controllers, handhelds & consoles. Join players anywhere.",
+        "title": "XBOX Official Site: Play Games Anywhere | XBOXYour Privacy Choices Opt-Out Icon",
+        "metaDescription": "Play with XBOX on PC, console, & more. Explore Game Pass. Discover thousands of games. Shop controllers, handhelds, & consoles. Join players anywhere.",
         "h1Count": 1,
-        "h2Count": 24,
-        "images": 42,
+        "h2Count": 30,
+        "images": 53,
         "imagesWithoutAlt": 0,
-        "links": 178,
-        "canonical": "https://www.xbox.com/en-CA/",
+        "links": 203,
+        "canonical": "https://www.xbox.com/en-US/",
         "ogTitle": "XBOX Official Site: Consoles, Games, and Community | XBOX",
         "schemaOrg": true
       },
@@ -2958,8 +2910,8 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 53,
-        "stylesheets": 11,
+        "scripts": 63,
+        "stylesheets": 14,
         "iframes": 3
       },
       "security": {
@@ -2967,11 +2919,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2870,
-        "headings": 25
+        "wordCount": 2934,
+        "headings": 32
       },
-      "scrapedAt": "2026-12-19T01:04:10.268Z",
-      "hash": "16569578ab89fa98bf22e74da921ff88",
+      "scrapedAt": "2026-12-19T07:31:38.126Z",
+      "hash": "d0f09ec445a66e2e477b76b1d64ac4f1",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2992,7 +2944,7 @@
         "title": "Microsoft SupportYour Privacy Choices Opt-Out Icon",
         "metaDescription": "Microsoft Support is here to help you with Microsoft products. Find how-to articles, videos, and training for Microsoft Copilot, Microsoft 365, Windows 11, Surface, and more.",
         "h1Count": 1,
-        "h2Count": 2,
+        "h2Count": 8,
         "images": 15,
         "imagesWithoutAlt": 14,
         "links": 103,
@@ -3003,23 +2955,23 @@
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 1
+        "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 15,
+        "scripts": 14,
         "stylesheets": 8,
-        "iframes": 1
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 788,
-        "headings": 17
+        "wordCount": 694,
+        "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:04:12.097Z",
-      "hash": "629fe4699c37010cdd5d3c1b3d41a245",
+      "scrapedAt": "2026-12-19T07:31:39.941Z",
+      "hash": "160c882b9854013f2cbc0063d979637b",
       "scores": {
         "accessibility": 70,
         "seo": 95,
@@ -3043,8 +2995,8 @@
         "h2Count": 0,
         "images": 0,
         "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "https://apps.microsoft.com/home?hl=en-US&gl=CA",
+        "links": 0,
+        "canonical": "https://apps.microsoft.com/home?hl=en-US&gl=US",
         "ogTitle": "Microsoft Store - Download apps, games & more for your Windows PC",
         "schemaOrg": true
       },
@@ -3063,11 +3015,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 69,
+        "wordCount": 6,
         "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:04:14.018Z",
-      "hash": "d69f731ec9c14e58c79f52e5f2920a74",
+      "scrapedAt": "2026-12-19T07:31:42.057Z",
+      "hash": "b4a5f79773724e07db251dbe456bceef",
       "scores": {
         "accessibility": 80,
         "seo": 85,
@@ -3091,7 +3043,7 @@
         "h2Count": 10,
         "images": 74,
         "imagesWithoutAlt": 0,
-        "links": 181,
+        "links": 179,
         "canonical": "https://developer.microsoft.com/en-us/",
         "ogTitle": "Microsoft Developer",
         "schemaOrg": false
@@ -3111,11 +3063,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2076,
+        "wordCount": 2018,
         "headings": 92
       },
-      "scrapedAt": "2026-12-19T01:04:17.641Z",
-      "hash": "080e15ee8d1f10455587a2766c5c33d0",
+      "scrapedAt": "2026-12-19T07:31:44.437Z",
+      "hash": "3334717dcb8cde37615391f7dae216bd",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -3139,7 +3091,7 @@
         "h2Count": 2,
         "images": 10,
         "imagesWithoutAlt": 6,
-        "links": 80,
+        "links": 78,
         "canonical": "",
         "ogTitle": "Microsoft Learn: Build with answers in reach",
         "schemaOrg": true
@@ -3150,7 +3102,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 7,
+        "scripts": 10,
         "stylesheets": 1,
         "iframes": 0
       },
@@ -3159,11 +3111,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 510,
+        "wordCount": 445,
         "headings": 6
       },
-      "scrapedAt": "2026-12-19T01:04:20.189Z",
-      "hash": "2406574e0091aa69dc1a97519c1d404e",
+      "scrapedAt": "2026-12-19T07:31:46.555Z",
+      "hash": "1783c00aa671204f1ca505901ab7089b",
       "scores": {
         "accessibility": 70,
         "seo": 90,
@@ -3198,7 +3150,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 86,
+        "scripts": 72,
         "stylesheets": 62,
         "iframes": 0
       },
@@ -3207,17 +3159,65 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 23946,
+        "wordCount": 23947,
         "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:04:25.877Z",
-      "hash": "7014c3b5d4c3cae8e7fa6ec07fd94511",
+      "scrapedAt": "2026-12-19T07:31:53.127Z",
+      "hash": "cde656ec6ed054ef0e5b7093b340efac",
       "scores": {
         "accessibility": 80,
         "seo": 95,
         "performance": 65,
         "security": 100,
         "overall": 85
+      }
+    },
+    {
+      "url": "https://marketplace.microsoft.com",
+      "name": "Microsoft Marketplace",
+      "type": "enterprise",
+      "region": "international",
+      "category": "general",
+      "title": "Microsoft MarketplaceYour Privacy Choices Opt-Out Icon",
+      "description": "Accelerate your AI transformation with Microsoft Marketplace—your trusted source to find, try, and buy cloud solutions, AI apps, and agents to meet",
+      "seo": {
+        "title": "Microsoft MarketplaceYour Privacy Choices Opt-Out Icon",
+        "metaDescription": "Accelerate your AI transformation with Microsoft Marketplace—your trusted source to find, try, and buy cloud solutions, AI apps, and agents to meet",
+        "h1Count": 1,
+        "h2Count": 1,
+        "images": 15,
+        "imagesWithoutAlt": 0,
+        "links": 60,
+        "canonical": "https://marketplace.microsoft.com/en-us/",
+        "ogTitle": "Microsoft Marketplace",
+        "schemaOrg": false
+      },
+      "accessibility": {
+        "hasLangAttr": true,
+        "formLabels": 4,
+        "ariaLandmarks": 0
+      },
+      "performance": {
+        "scripts": 22,
+        "stylesheets": 2,
+        "iframes": 0
+      },
+      "security": {
+        "isHttps": true,
+        "mixedContent": 0
+      },
+      "content": {
+        "wordCount": 20893,
+        "headings": 7
+      },
+      "scrapedAt": "2026-12-19T07:31:55.095Z",
+      "hash": "7ce148b17167e7994eebb0fc0219ff92",
+      "scores": {
+        "accessibility": 80,
+        "seo": 95,
+        "performance": 80,
+        "security": 100,
+        "overall": 89
       }
     },
     {
@@ -3235,7 +3235,7 @@
         "h2Count": 10,
         "images": 30,
         "imagesWithoutAlt": 0,
-        "links": 163,
+        "links": 161,
         "canonical": "https://visualstudio.microsoft.com/",
         "ogTitle": "Visual Studio: IDE and Code Editor for Software Development",
         "schemaOrg": false
@@ -3255,11 +3255,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1900,
+        "wordCount": 1837,
         "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:04:30.157Z",
-      "hash": "6f4aee5baa9bd14556aa6233a1abe57b",
+      "scrapedAt": "2026-12-19T07:31:57.294Z",
+      "hash": "abddb1dc3ac0995dd54072dad0b2e515",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -3283,7 +3283,7 @@
         "h2Count": 3,
         "images": 23,
         "imagesWithoutAlt": 0,
-        "links": 265,
+        "links": 264,
         "canonical": "https://blog.google/",
         "ogTitle": "News from Google",
         "schemaOrg": true
@@ -3303,11 +3303,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3697,
+        "wordCount": 3675,
         "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:04:32.392Z",
-      "hash": "0f4522af21c633bc4a045fc2ef6c6236",
+      "scrapedAt": "2026-12-19T07:31:59.180Z",
+      "hash": "faf72ed43f383c9feee99e4463d18a0c",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -3331,7 +3331,7 @@
         "h2Count": 11,
         "images": 69,
         "imagesWithoutAlt": 0,
-        "links": 170,
+        "links": 169,
         "canonical": "https://deepmind.google/",
         "ogTitle": "Google DeepMind",
         "schemaOrg": true
@@ -3342,7 +3342,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 16,
+        "scripts": 17,
         "stylesheets": 4,
         "iframes": 5
       },
@@ -3351,11 +3351,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1368,
+        "wordCount": 1331,
         "headings": 28
       },
-      "scrapedAt": "2026-12-19T01:04:34.410Z",
-      "hash": "5490a5590dabba27db8d8b670598a5c7",
+      "scrapedAt": "2026-12-19T07:32:01.304Z",
+      "hash": "0424874fda283318ba1bed7da7998508",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -3379,7 +3379,7 @@
         "h2Count": 18,
         "images": 191,
         "imagesWithoutAlt": 0,
-        "links": 238,
+        "links": 237,
         "canonical": "https://ai.google/",
         "ogTitle": "Google AI - How we're making AI helpful for everyone",
         "schemaOrg": true
@@ -3390,7 +3390,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 14,
+        "scripts": 15,
         "stylesheets": 4,
         "iframes": 1
       },
@@ -3399,11 +3399,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3904,
+        "wordCount": 3867,
         "headings": 67
       },
-      "scrapedAt": "2026-12-19T01:04:38.872Z",
-      "hash": "c6d610c9c671fce45a02d1b0ce55c98f",
+      "scrapedAt": "2026-12-19T07:32:03.132Z",
+      "hash": "fb07dc3803c145ee29ac5e92b5632d4b",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -3419,10 +3419,10 @@
       "region": "international",
       "category": "general",
       "title": "YouTube",
-      "description": "Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.",
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "seo": {
         "title": "YouTube",
-        "metaDescription": "Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.",
+        "metaDescription": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "h1Count": 4,
         "h2Count": 2,
         "images": 7,
@@ -3447,11 +3447,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 551,
+        "wordCount": 538,
         "headings": 8
       },
-      "scrapedAt": "2026-12-19T01:04:41.063Z",
-      "hash": "dde36565e86ba44553ec188f0375624c",
+      "scrapedAt": "2026-12-19T07:32:05.175Z",
+      "hash": "48b6955c8c2728d6cfac64260c6d14e6",
       "scores": {
         "accessibility": 75,
         "seo": 95,
@@ -3475,7 +3475,7 @@
         "h2Count": 3,
         "images": 23,
         "imagesWithoutAlt": 0,
-        "links": 265,
+        "links": 264,
         "canonical": "https://blog.google/",
         "ogTitle": "News from Google",
         "schemaOrg": true
@@ -3495,11 +3495,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3724,
+        "wordCount": 3675,
         "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:04:45.281Z",
-      "hash": "b3d6ad398916b8e73ddb83a4b9185de7",
+      "scrapedAt": "2026-12-19T07:32:07.044Z",
+      "hash": "faf72ed43f383c9feee99e4463d18a0c",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -3523,7 +3523,7 @@
         "h2Count": 7,
         "images": 1,
         "imagesWithoutAlt": 0,
-        "links": 34,
+        "links": 33,
         "canonical": "https://www.google.com/about/careers/applications/",
         "ogTitle": "Search for your career at Google.",
         "schemaOrg": false
@@ -3534,20 +3534,20 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 32,
+        "scripts": 34,
         "stylesheets": 3,
-        "iframes": 1
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 8789,
+        "wordCount": 8751,
         "headings": 7
       },
-      "scrapedAt": "2026-12-19T01:04:47.484Z",
-      "hash": "83df6401893d6270129d65b4c5ccadc2",
+      "scrapedAt": "2026-12-19T07:32:08.982Z",
+      "hash": "c2d53a4d12468df6f4dea1d21b795e19",
       "scores": {
         "accessibility": 100,
         "seo": 80,
@@ -3594,7 +3594,7 @@
         "wordCount": 46914,
         "headings": 169
       },
-      "scrapedAt": "2026-12-19T01:04:49.806Z",
+      "scrapedAt": "2026-12-19T07:32:11.206Z",
       "hash": "68ec942f12ed797eb4a4b0e7a2cb5794",
       "scores": {
         "accessibility": 70,
@@ -3642,7 +3642,7 @@
         "wordCount": 3854,
         "headings": 2
       },
-      "scrapedAt": "2026-12-19T01:04:52.778Z",
+      "scrapedAt": "2026-12-19T07:32:13.656Z",
       "hash": "cf592b6218d3ab9e6818b4a2750cc084",
       "scores": {
         "accessibility": 80,
@@ -3665,20 +3665,20 @@
         "metaDescription": "",
         "h1Count": 0,
         "h2Count": 0,
-        "images": 8,
-        "imagesWithoutAlt": 1,
-        "links": 24,
+        "images": 6,
+        "imagesWithoutAlt": 0,
+        "links": 20,
         "canonical": "",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 1,
+        "formLabels": 0,
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 22,
+        "scripts": 21,
         "stylesheets": 2,
         "iframes": 0
       },
@@ -3687,17 +3687,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1792,
+        "wordCount": 1672,
         "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:04:54.829Z",
-      "hash": "e483b7cc8e9c47b75f6a0637966bdb3b",
+      "scrapedAt": "2026-12-19T07:32:15.542Z",
+      "hash": "92303140bcd0aae961310563968a9253",
       "scores": {
-        "accessibility": 95,
+        "accessibility": 100,
         "seo": 55,
         "performance": 80,
         "security": 100,
-        "overall": 83
+        "overall": 84
       }
     },
     {
@@ -3715,7 +3715,7 @@
         "h2Count": 9,
         "images": 12,
         "imagesWithoutAlt": 0,
-        "links": 19,
+        "links": 18,
         "canonical": "https://crisisresilience.google/",
         "ogTitle": "Crisis Resilience | Google",
         "schemaOrg": true
@@ -3735,11 +3735,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 498,
+        "wordCount": 460,
         "headings": 12
       },
-      "scrapedAt": "2026-12-19T01:04:56.893Z",
-      "hash": "8c44c12fa446f93a2a7a9bf28e9917e7",
+      "scrapedAt": "2026-12-19T07:32:17.325Z",
+      "hash": "d5e51e3dab70ca08c772ad2aeddd6dce",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -3763,8 +3763,8 @@
         "h2Count": 3,
         "images": 14,
         "imagesWithoutAlt": 0,
-        "links": 40,
-        "canonical": "https://www.google.org/",
+        "links": 39,
+        "canonical": "https://www.google.org/intl/en_us/",
         "ogTitle": "Google.org: Google's philanthropy",
         "schemaOrg": true
       },
@@ -3783,11 +3783,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 318,
+        "wordCount": 280,
         "headings": 15
       },
-      "scrapedAt": "2026-12-19T01:04:58.831Z",
-      "hash": "d1a86a37ee6415cfada6ebd5ca7582d7",
+      "scrapedAt": "2026-12-19T07:32:19.061Z",
+      "hash": "f4e9ec39c75a5f2704a29104d224bde2",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -3802,28 +3802,28 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Amazon Music | Listen to songs, podcasts, & more",
-      "description": "Busca y escucha tu música, playlists y podcasts favoritos desde tu navegador. Elige entre más de 100 millones de canciones en Amazon Music Unlimited.",
+      "title": "Amazon Music | Stream Songs, Podcasts & Audiobooks",
+      "description": "Stream millions of songs and podcasts ad-free with Amazon Music Unlimited. Download our mobile app now.",
       "seo": {
-        "title": "Amazon Music | Listen to songs, podcasts, & more",
-        "metaDescription": "Busca y escucha tu música, playlists y podcasts favoritos desde tu navegador. Elige entre más de 100 millones de canciones en Amazon Music Unlimited.",
-        "h1Count": 0,
+        "title": "Amazon Music | Stream Songs, Podcasts & Audiobooks",
+        "metaDescription": "Stream millions of songs and podcasts ad-free with Amazon Music Unlimited. Download our mobile app now.",
+        "h1Count": 5,
         "h2Count": 0,
-        "images": 2,
-        "imagesWithoutAlt": 0,
-        "links": 1,
-        "canonical": "https://music.amazon.com",
+        "images": 65,
+        "imagesWithoutAlt": 1,
+        "links": 136,
+        "canonical": "https://music.amazon.com/",
         "ogTitle": "",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 1
+        "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 14,
-        "stylesheets": 0,
+        "scripts": 10,
+        "stylesheets": 58,
         "iframes": 0
       },
       "security": {
@@ -3831,17 +3831,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 16,
-        "headings": 0
+        "wordCount": 2414,
+        "headings": 9
       },
-      "scrapedAt": "2026-12-19T01:05:00.886Z",
-      "hash": "442569e1d8b5ca2f6f2381c7a9ad183c",
+      "scrapedAt": "2026-12-19T07:32:21.098Z",
+      "hash": "546bb1e9e77196b33e3a4bc5d76efc07",
       "scores": {
-        "accessibility": 100,
-        "seo": 85,
-        "performance": 100,
+        "accessibility": 95,
+        "seo": 100,
+        "performance": 85,
         "security": 100,
-        "overall": 96
+        "overall": 95
       }
     },
     {
@@ -3879,11 +3879,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1750,
+        "wordCount": 1690,
         "headings": 8
       },
-      "scrapedAt": "2026-12-19T01:05:03.165Z",
-      "hash": "475fc5ba7658a22936626765d70d2c76",
+      "scrapedAt": "2026-12-19T07:32:23.123Z",
+      "hash": "e756a985d48811bbef1aa366799565fd",
       "scores": {
         "accessibility": 70,
         "seo": 95,
@@ -3927,11 +3927,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4967,
+        "wordCount": 4904,
         "headings": 19
       },
-      "scrapedAt": "2026-12-19T01:05:05.390Z",
-      "hash": "d098a1144138e87465696d8154dccbbb",
+      "scrapedAt": "2026-12-19T07:32:25.150Z",
+      "hash": "817c957de86c01f05297ac8aa0916d83",
       "scores": {
         "accessibility": 70,
         "seo": 95,
@@ -3975,11 +3975,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4004,
+        "wordCount": 4293,
         "headings": 22
       },
-      "scrapedAt": "2026-12-19T01:05:09.226Z",
-      "hash": "f414caf4a54ebaa609bca5eaf44125eb",
+      "scrapedAt": "2026-12-19T07:32:27.445Z",
+      "hash": "9e536beeb54b3f534f2e84196a9f713e",
       "scores": {
         "accessibility": 80,
         "seo": 95,
@@ -4000,10 +4000,10 @@
         "title": "Amazon News: Breaking news about Amazon and latest company updates",
         "metaDescription": "News announcements, original stories, and facts about Amazon.",
         "h1Count": 1,
-        "h2Count": 3,
+        "h2Count": 2,
         "images": 29,
         "imagesWithoutAlt": 1,
-        "links": 152,
+        "links": 151,
         "canonical": "https://www.aboutamazon.com/",
         "ogTitle": "Amazon News: Breaking news about Amazon and latest company updates",
         "schemaOrg": true
@@ -4014,7 +4014,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 63,
+        "scripts": 64,
         "stylesheets": 6,
         "iframes": 1
       },
@@ -4023,11 +4023,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4143,
-        "headings": 4
+        "wordCount": 4153,
+        "headings": 3
       },
-      "scrapedAt": "2026-12-19T01:05:11.210Z",
-      "hash": "e1d2af95a79d508cab4b1ce9140d382b",
+      "scrapedAt": "2026-12-19T07:32:29.120Z",
+      "hash": "225d4c45116e465d3676a8246b188f35",
       "scores": {
         "accessibility": 95,
         "seo": 100,
@@ -4074,7 +4074,7 @@
         "wordCount": 2339,
         "headings": 37
       },
-      "scrapedAt": "2026-12-19T01:05:14.419Z",
+      "scrapedAt": "2026-12-19T07:32:31.915Z",
       "hash": "fc5534e0e24093bfb6d27c04762a264e",
       "scores": {
         "accessibility": 80,
@@ -4122,7 +4122,7 @@
         "wordCount": 2298,
         "headings": 7
       },
-      "scrapedAt": "2026-12-19T01:05:17.264Z",
+      "scrapedAt": "2026-12-19T07:32:33.859Z",
       "hash": "2417b1e21b40d1acfd3f3b3c5e9263d7",
       "scores": {
         "accessibility": 80,
@@ -4145,9 +4145,9 @@
         "metaDescription": "Learn how to create an Amazon selling account, list products, and grow your business with programs like Fulfillment by Amazon (FBA).",
         "h1Count": 1,
         "h2Count": 3,
-        "images": 96,
+        "images": 95,
         "imagesWithoutAlt": 70,
-        "links": 195,
+        "links": 193,
         "canonical": "https://sell.amazon.com",
         "ogTitle": "Sell on Amazon | Start selling on Amazon.com today",
         "schemaOrg": false
@@ -4160,18 +4160,18 @@
       "performance": {
         "scripts": 43,
         "stylesheets": 2,
-        "iframes": 3
+        "iframes": 2
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3929,
+        "wordCount": 3928,
         "headings": 53
       },
-      "scrapedAt": "2026-12-19T01:05:19.421Z",
-      "hash": "c75528135db8d69dd248c08c040df4bc",
+      "scrapedAt": "2026-12-19T07:32:35.694Z",
+      "hash": "b9e6408622e88c5ce2074503b7f16229",
       "scores": {
         "accessibility": 50,
         "seo": 95,
@@ -4218,7 +4218,7 @@
         "wordCount": 1250,
         "headings": 13
       },
-      "scrapedAt": "2026-12-19T01:05:21.809Z",
+      "scrapedAt": "2026-12-19T07:32:37.723Z",
       "hash": "70464a11dde97fdacf11e7f170a64772",
       "scores": {
         "accessibility": 50,
@@ -4266,7 +4266,7 @@
         "wordCount": 392,
         "headings": 2
       },
-      "scrapedAt": "2026-12-19T01:05:23.744Z",
+      "scrapedAt": "2026-12-19T07:32:39.462Z",
       "hash": "ad6835480f37e3a9222d073e649ca954",
       "scores": {
         "accessibility": 70,
@@ -4302,20 +4302,20 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 26,
+        "scripts": 41,
         "stylesheets": 2,
-        "iframes": 1
+        "iframes": 0
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 7256,
+        "wordCount": 7219,
         "headings": 32
       },
-      "scrapedAt": "2026-12-19T01:05:25.910Z",
-      "hash": "ac2aeff1ca4a03a0cf679e52a6acb9f5",
+      "scrapedAt": "2026-12-19T07:32:41.365Z",
+      "hash": "9e6dfdd5718997e4d9cb60da5dbb30b0",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -4362,7 +4362,7 @@
         "wordCount": 421,
         "headings": 11
       },
-      "scrapedAt": "2026-12-19T01:05:28.573Z",
+      "scrapedAt": "2026-12-19T07:32:44.112Z",
       "hash": "bcc8512357482f630868e52916c2c25c",
       "scores": {
         "accessibility": 50,
@@ -4410,7 +4410,7 @@
         "wordCount": 796,
         "headings": 14
       },
-      "scrapedAt": "2026-12-19T01:05:31.822Z",
+      "scrapedAt": "2026-12-19T07:32:47.202Z",
       "hash": "aa1ec09d27bc34a077015513ca42058f",
       "scores": {
         "accessibility": 75,
@@ -4458,7 +4458,7 @@
         "wordCount": 727,
         "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:05:33.836Z",
+      "scrapedAt": "2026-12-19T07:32:48.978Z",
       "hash": "732acfef185287a3cd0fb78e085887ff",
       "scores": {
         "accessibility": 90,
@@ -4483,7 +4483,7 @@
         "h2Count": 14,
         "images": 72,
         "imagesWithoutAlt": 0,
-        "links": 66,
+        "links": 65,
         "canonical": "https://health.google/",
         "ogTitle": "Google for Health - What Is Google for Health?",
         "schemaOrg": true
@@ -4503,11 +4503,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1077,
+        "wordCount": 1039,
         "headings": 15
       },
-      "scrapedAt": "2026-12-19T01:05:35.951Z",
-      "hash": "2aca66bb2d81ac4adedb052e035650d6",
+      "scrapedAt": "2026-12-19T07:32:50.907Z",
+      "hash": "79bc00cec7742b3805f57ade70dfa7a1",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -4531,7 +4531,7 @@
         "h2Count": 4,
         "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 131,
+        "links": 130,
         "canonical": "https://copilot.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -4551,11 +4551,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 13490,
+        "wordCount": 13792,
         "headings": 23
       },
-      "scrapedAt": "2026-12-19T01:05:37.815Z",
-      "hash": "ccdb2b13038d0a0382049b3580334099",
+      "scrapedAt": "2026-12-19T07:32:52.710Z",
+      "hash": "0a09fcb351c45984ec33eff71b51157b",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -4602,7 +4602,7 @@
         "wordCount": 7120,
         "headings": 70
       },
-      "scrapedAt": "2026-12-19T01:05:40.011Z",
+      "scrapedAt": "2026-12-19T07:32:55.075Z",
       "hash": "fdf7446e51f7ec58f34bc648f54557d3",
       "scores": {
         "accessibility": 100,
@@ -4624,10 +4624,10 @@
         "title": "Find Locations",
         "metaDescription": "Place to find locations for apple products",
         "h1Count": 1,
-        "h2Count": 37,
+        "h2Count": 36,
         "images": 3,
         "imagesWithoutAlt": 0,
-        "links": 310,
+        "links": 305,
         "canonical": "https://locate.apple.com/",
         "ogTitle": "",
         "schemaOrg": false
@@ -4647,11 +4647,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1102,
-        "headings": 49
+        "wordCount": 1059,
+        "headings": 48
       },
-      "scrapedAt": "2026-12-19T01:05:42.020Z",
-      "hash": "2d4034aa14d212cb172ae27a2adda2a2",
+      "scrapedAt": "2026-12-19T07:32:56.813Z",
+      "hash": "17a321383558149bc6cde5010471226d",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -4672,40 +4672,40 @@
         "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & AppsYour Privacy Choices Opt-Out Icon",
         "metaDescription": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
         "h1Count": 1,
-        "h2Count": 17,
-        "images": 24,
+        "h2Count": 30,
+        "images": 48,
         "imagesWithoutAlt": 0,
-        "links": 119,
-        "canonical": "https://www.microsoft.com/en-ca",
+        "links": 138,
+        "canonical": "https://www.microsoft.com/en-us",
         "ogTitle": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-        "schemaOrg": false
+        "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 2
+        "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 170,
-        "stylesheets": 13,
-        "iframes": 2
+        "scripts": 315,
+        "stylesheets": 14,
+        "iframes": 3
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 808,
-        "headings": 23
+        "wordCount": 5269,
+        "headings": 35
       },
-      "scrapedAt": "2026-12-19T01:05:44.764Z",
-      "hash": "5cb150896c65f8498b1f127438379806",
+      "scrapedAt": "2026-12-19T07:32:59.807Z",
+      "hash": "374acda39a88fa594f6bc69f5e4b7f75",
       "scores": {
         "accessibility": 100,
-        "seo": 95,
+        "seo": 100,
         "performance": 65,
         "security": 100,
-        "overall": 90
+        "overall": 91
       }
     },
     {
@@ -4714,16 +4714,16 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Sign in to your account",
-      "description": "",
+      "title": "aka.ms Link Management",
+      "description": "Microsoft's internal link redirection service management interface",
       "seo": {
-        "title": "Sign in to your account",
-        "metaDescription": "",
+        "title": "aka.ms Link Management",
+        "metaDescription": "Microsoft's internal link redirection service management interface",
         "h1Count": 0,
-        "h2Count": 0,
-        "images": 2,
-        "imagesWithoutAlt": 1,
-        "links": 4,
+        "h2Count": 1,
+        "images": 0,
+        "imagesWithoutAlt": 0,
+        "links": 2,
         "canonical": "",
         "ogTitle": "",
         "schemaOrg": false
@@ -4731,10 +4731,10 @@
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 2
+        "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 10,
+        "scripts": 1,
         "stylesheets": 1,
         "iframes": 0
       },
@@ -4743,14 +4743,14 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 21,
-        "headings": 0
+        "wordCount": 50,
+        "headings": 1
       },
-      "scrapedAt": "2026-12-19T01:05:46.939Z",
-      "hash": "c8f83bc5bc4ce4362745518bdaffc5ff",
+      "scrapedAt": "2026-12-19T07:33:01.702Z",
+      "hash": "8372f3a359c5f3150792ea5f37d9d043",
       "scores": {
-        "accessibility": 95,
-        "seo": 55,
+        "accessibility": 80,
+        "seo": 70,
         "performance": 100,
         "security": 100,
         "overall": 88
@@ -4794,7 +4794,7 @@
         "wordCount": 1428,
         "headings": 11
       },
-      "scrapedAt": "2026-12-19T01:05:49.018Z",
+      "scrapedAt": "2026-12-19T07:33:03.562Z",
       "hash": "6b66955594009eee9adef4f15aecb150",
       "scores": {
         "accessibility": 100,
@@ -4819,7 +4819,7 @@
         "h2Count": 34,
         "images": 51,
         "imagesWithoutAlt": 0,
-        "links": 276,
+        "links": 275,
         "canonical": "https://blog.youtube/",
         "ogTitle": "YouTube Insider",
         "schemaOrg": true
@@ -4839,11 +4839,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3847,
+        "wordCount": 3825,
         "headings": 81
       },
-      "scrapedAt": "2026-12-19T01:05:50.968Z",
-      "hash": "6ef00a567c44f5e4dd7c34768b008cdd",
+      "scrapedAt": "2026-12-19T07:33:05.359Z",
+      "hash": "b8da73a93aa0f61fece0fa10c6c5d954",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -4890,7 +4890,7 @@
         "wordCount": 0,
         "headings": 0
       },
-      "scrapedAt": "2026-12-19T01:05:53.329Z",
+      "scrapedAt": "2026-12-19T07:33:07.382Z",
       "hash": "d55d0bce0ad1c2c4d658303d048a8086",
       "scores": {
         "accessibility": 80,
@@ -4906,23 +4906,23 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Googlebook: Laptops designed for Gemini Intelligence",
-      "description": "The first laptop designed for Gemini Intelligence. Googlebook is crafted with premium materials for powerful performance and syncs effortlessly with your phone.",
+      "title": "Googlebook: A Laptop Designed for Gemini Intelligence",
+      "description": "The first laptop designed for Gemini Intelligence. Googlebook is crafted with premium materials for powerful performance, and syncs effortlessly with your phone.",
       "seo": {
-        "title": "Googlebook: Laptops designed for Gemini Intelligence",
-        "metaDescription": "The first laptop designed for Gemini Intelligence. Googlebook is crafted with premium materials for powerful performance and syncs effortlessly with your phone.",
+        "title": "Googlebook: A Laptop Designed for Gemini Intelligence",
+        "metaDescription": "The first laptop designed for Gemini Intelligence. Googlebook is crafted with premium materials for powerful performance, and syncs effortlessly with your phone.",
         "h1Count": 1,
-        "h2Count": 15,
-        "images": 39,
+        "h2Count": 16,
+        "images": 44,
         "imagesWithoutAlt": 0,
-        "links": 43,
-        "canonical": "https://googlebook.google/intl/en_ca/",
-        "ogTitle": "Googlebook: Laptops designed for Gemini Intelligence",
+        "links": 44,
+        "canonical": "https://googlebook.google/",
+        "ogTitle": "Googlebook: A Laptop Designed for Gemini Intelligence",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 2,
+        "formLabels": 1,
         "ariaLandmarks": 1
       },
       "performance": {
@@ -4935,11 +4935,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1579,
-        "headings": 33
+        "wordCount": 1426,
+        "headings": 35
       },
-      "scrapedAt": "2026-12-19T01:05:55.263Z",
-      "hash": "2ff2f25d3d0b5c2a64f97039bcd14c06",
+      "scrapedAt": "2026-12-19T07:33:09.156Z",
+      "hash": "4268759f6231dda341ec766f618aa0f2",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -4963,7 +4963,7 @@
         "h2Count": 5,
         "images": 11,
         "imagesWithoutAlt": 0,
-        "links": 100,
+        "links": 99,
         "canonical": "",
         "ogTitle": "Home - Partner Marketing Hub",
         "schemaOrg": true
@@ -4983,11 +4983,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 364,
+        "wordCount": 343,
         "headings": 10
       },
-      "scrapedAt": "2026-12-19T01:05:57.928Z",
-      "hash": "a061a865974473456994108b15b24de7",
+      "scrapedAt": "2026-12-19T07:33:11.705Z",
+      "hash": "33e45485dcc622f6dc4c29e2de555b9e",
       "scores": {
         "accessibility": 80,
         "seo": 90,
@@ -5011,7 +5011,7 @@
         "h2Count": 7,
         "images": 5,
         "imagesWithoutAlt": 0,
-        "links": 335,
+        "links": 334,
         "canonical": "https://trends.withgoogle.com/year-in-search/2026/",
         "ogTitle": "Google's Year in Search",
         "schemaOrg": false
@@ -5031,17 +5031,65 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1510,
+        "wordCount": 1490,
         "headings": 122
       },
-      "scrapedAt": "2026-12-19T01:06:00.118Z",
-      "hash": "5a57e5d71cbef620b2e33801dee901ce",
+      "scrapedAt": "2026-12-19T07:33:13.730Z",
+      "hash": "e7dd0261ab3e0123f5334de43c8a69ed",
       "scores": {
         "accessibility": 80,
         "seo": 95,
         "performance": 100,
         "security": 100,
         "overall": 94
+      }
+    },
+    {
+      "url": "https://www.amazon.ca",
+      "name": "Shop on Amazon.ca",
+      "type": "enterprise",
+      "region": "international",
+      "category": "general",
+      "title": "Amazon.ca",
+      "description": "",
+      "seo": {
+        "title": "Amazon.ca",
+        "metaDescription": "",
+        "h1Count": 0,
+        "h2Count": 0,
+        "images": 0,
+        "imagesWithoutAlt": 0,
+        "links": 2,
+        "canonical": "",
+        "ogTitle": "",
+        "schemaOrg": false
+      },
+      "accessibility": {
+        "hasLangAttr": true,
+        "formLabels": 0,
+        "ariaLandmarks": 0
+      },
+      "performance": {
+        "scripts": 0,
+        "stylesheets": 1,
+        "iframes": 0
+      },
+      "security": {
+        "isHttps": true,
+        "mixedContent": 0
+      },
+      "content": {
+        "wordCount": 23,
+        "headings": 1
+      },
+      "scrapedAt": "2026-12-19T07:33:15.301Z",
+      "hash": "fe06a898bb9769e4a501e468dd3348a6",
+      "scores": {
+        "accessibility": 80,
+        "seo": 55,
+        "performance": 100,
+        "security": 100,
+        "overall": 84
       }
     }
   ]
