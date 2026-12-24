@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:51:32.851Z",
+  "timestamp": "2026-12-24T23:59:23.811Z",
   "totalScraped": 106,
   "totalTargets": 107,
   "changedCount": 106,
@@ -19,7 +19,7 @@
         "h2Count": 38,
         "images": 51,
         "imagesWithoutAlt": 0,
-        "links": 365,
+        "links": 362,
         "canonical": "https://www.apple.com/",
         "ogTitle": "Apple",
         "schemaOrg": true
@@ -39,11 +39,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4707,
+        "wordCount": 4583,
         "headings": 56
       },
-      "scrapedAt": "2026-12-24T19:47:16.675Z",
-      "hash": "632a82d2ef611c3d13df8e1bdc612e20",
+      "scrapedAt": "2026-12-24T23:55:06.810Z",
+      "hash": "b01d03484cd11c2d993d2659bb7f2bad",
       "scores": {
         "accessibility": 100,
         "seo": 85,
@@ -65,7 +65,7 @@
         "metaDescription": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
         "h1Count": 1,
         "h2Count": 29,
-        "images": 46,
+        "images": 44,
         "imagesWithoutAlt": 0,
         "links": 137,
         "canonical": "https://www.microsoft.com/en-us",
@@ -78,7 +78,7 @@
         "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 306,
+        "scripts": 304,
         "stylesheets": 14,
         "iframes": 3
       },
@@ -87,11 +87,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 5234,
-        "headings": 34
+        "wordCount": 5226,
+        "headings": 33
       },
-      "scrapedAt": "2026-12-24T19:47:20.256Z",
-      "hash": "2a47968ec1716cf0e7d4c2b8341164e5",
+      "scrapedAt": "2026-12-24T23:55:10.328Z",
+      "hash": "ca439e8c6f4932fdff572e90a53e2307",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -106,28 +106,28 @@
       "type": "enterprise",
       "region": "us",
       "category": "technology",
-      "title": "Amazon.com",
-      "description": "",
+      "title": "Amazon.com. Spend less. Smile more.",
+      "description": "Free shipping on millions of items. Get the best of Shopping and Entertainment with Prime. Enjoy low prices and great deals on the largest selection of everyday essentials and other products, including fashion, home, beauty, electronics, Alexa Devices, sporting goods, toys, automotive, pets, baby, books, video games, musical instruments, office supplies, and more.",
       "seo": {
-        "title": "Amazon.com",
-        "metaDescription": "",
+        "title": "Amazon.com. Spend less. Smile more.",
+        "metaDescription": "Free shipping on millions of items. Get the best of Shopping and Entertainment with Prime. Enjoy low prices and great deals on the largest selection of everyday essentials and other products, including fashion, home, beauty, electronics, Alexa Devices, sporting goods, toys, automotive, pets, baby, books, video games, musical instruments, office supplies, and more.",
         "h1Count": 0,
-        "h2Count": 0,
-        "images": 0,
+        "h2Count": 17,
+        "images": 46,
         "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "",
+        "links": 126,
+        "canonical": "https://www.amazon.com/",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 0
+        "formLabels": 44,
+        "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 0,
-        "stylesheets": 1,
+        "scripts": 140,
+        "stylesheets": 8,
         "iframes": 0
       },
       "security": {
@@ -135,17 +135,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 21,
-        "headings": 1
+        "wordCount": 11596,
+        "headings": 17
       },
-      "scrapedAt": "2026-12-24T19:47:22.281Z",
-      "hash": "6b5a20f1a15801788b834d996e50ef6d",
+      "scrapedAt": "2026-12-24T23:55:13.154Z",
+      "hash": "ad47ce7b87c59e97870ba86b91d499e8",
       "scores": {
-        "accessibility": 80,
-        "seo": 55,
-        "performance": 100,
+        "accessibility": 100,
+        "seo": 80,
+        "performance": 80,
         "security": 100,
-        "overall": 84
+        "overall": 90
       }
     },
     {
@@ -174,7 +174,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 13,
+        "scripts": 12,
         "stylesheets": 3,
         "iframes": 1
       },
@@ -186,8 +186,8 @@
         "wordCount": 244,
         "headings": 10
       },
-      "scrapedAt": "2026-12-24T19:47:24.064Z",
-      "hash": "4dd227fd45dd056028f6c9b9e82952df",
+      "scrapedAt": "2026-12-24T23:55:14.922Z",
+      "hash": "edc82eb553190c473a19ad2d4e17c631",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -234,7 +234,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:47:25.682Z",
+      "scrapedAt": "2026-12-24T23:55:16.527Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -282,7 +282,7 @@
         "wordCount": 1364,
         "headings": 60
       },
-      "scrapedAt": "2026-12-24T19:47:28.108Z",
+      "scrapedAt": "2026-12-24T23:55:19.088Z",
       "hash": "d613cd6e6a4c7d9fbd396a079e156c02",
       "scores": {
         "accessibility": 60,
@@ -330,7 +330,7 @@
         "wordCount": 4885,
         "headings": 30
       },
-      "scrapedAt": "2026-12-24T19:47:30.331Z",
+      "scrapedAt": "2026-12-24T23:55:21.414Z",
       "hash": "8f4c3a325b4208529a2b4ae2bc344b4b",
       "scores": {
         "accessibility": 100,
@@ -352,10 +352,10 @@
         "title": "Walmart | Save Money. Live better.",
         "metaDescription": "Shop Walmart.com today for Every Day Low Prices. Join Walmart+ for unlimited free delivery from your store & free shipping with no order minimum. Start your free 30-day trial now!",
         "h1Count": 1,
-        "h2Count": 0,
+        "h2Count": 50,
         "images": 47,
         "imagesWithoutAlt": 0,
-        "links": 111,
+        "links": 562,
         "canonical": "https://www.walmart.com/",
         "ogTitle": "Walmart | Save Money. Live better.",
         "schemaOrg": true
@@ -366,7 +366,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 189,
+        "scripts": 192,
         "stylesheets": 1,
         "iframes": 2
       },
@@ -375,11 +375,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1449,
-        "headings": 1
+        "wordCount": 3294,
+        "headings": 51
       },
-      "scrapedAt": "2026-12-24T19:47:32.628Z",
-      "hash": "f67aee63db149ffba140b34a172b267b",
+      "scrapedAt": "2026-12-24T23:55:23.753Z",
+      "hash": "0f31fab9177a6ec684ed5cb9d1b6776d",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -401,8 +401,8 @@
         "metaDescription": "UnitedHealth Group helps people live healthier lives and helps make the health system work better for everyone.",
         "h1Count": 4,
         "h2Count": 4,
-        "images": 24,
-        "imagesWithoutAlt": 1,
+        "images": 27,
+        "imagesWithoutAlt": 3,
         "links": 138,
         "canonical": "https://www.unitedhealthgroup.com",
         "ogTitle": "UnitedHealth Group",
@@ -414,7 +414,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 57,
+        "scripts": 59,
         "stylesheets": 6,
         "iframes": 1
       },
@@ -423,17 +423,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4188,
+        "wordCount": 4209,
         "headings": 24
       },
-      "scrapedAt": "2026-12-24T19:47:35.164Z",
-      "hash": "67666b01f37c4e990d3bc0ff3081c15f",
+      "scrapedAt": "2026-12-24T23:55:25.803Z",
+      "hash": "b6ae971dc12220ba01096bc5ce965476",
       "scores": {
-        "accessibility": 75,
+        "accessibility": 65,
         "seo": 100,
         "performance": 80,
         "security": 100,
-        "overall": 89
+        "overall": 86
       }
     },
     {
@@ -474,7 +474,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:47:36.807Z",
+      "scrapedAt": "2026-12-24T23:55:27.422Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -519,11 +519,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1653,
+        "wordCount": 1657,
         "headings": 10
       },
-      "scrapedAt": "2026-12-24T19:47:40.320Z",
-      "hash": "9da5e5ec72f7b9c376e936e11409e763",
+      "scrapedAt": "2026-12-24T23:55:30.083Z",
+      "hash": "0a772030876cc2596ea46bec68a1bf8d",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -570,7 +570,7 @@
         "wordCount": 1563,
         "headings": 30
       },
-      "scrapedAt": "2026-12-24T19:47:43.214Z",
+      "scrapedAt": "2026-12-24T23:55:33.388Z",
       "hash": "6d9cd2aca888cc72555be6d0f7b8caa5",
       "scores": {
         "accessibility": 95,
@@ -618,7 +618,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:47:44.855Z",
+      "scrapedAt": "2026-12-24T23:55:35.018Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -666,7 +666,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:47:46.451Z",
+      "scrapedAt": "2026-12-24T23:55:36.626Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -714,7 +714,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:47:48.038Z",
+      "scrapedAt": "2026-12-24T23:55:38.241Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -750,7 +750,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 41,
+        "scripts": 39,
         "stylesheets": 2,
         "iframes": 0
       },
@@ -759,11 +759,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 4218,
+        "wordCount": 4214,
         "headings": 36
       },
-      "scrapedAt": "2026-12-24T19:47:50.838Z",
-      "hash": "dd9e1695dd21cb40a2e8d60e055aa098",
+      "scrapedAt": "2026-12-24T23:55:40.864Z",
+      "hash": "f62a9f3c09ef23554649cf2e832cd967",
       "scores": {
         "accessibility": 70,
         "seo": 100,
@@ -810,7 +810,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-24T19:47:52.508Z",
+      "scrapedAt": "2026-12-24T23:55:42.712Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -846,20 +846,20 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 160,
+        "scripts": 138,
         "stylesheets": 29,
-        "iframes": 5
+        "iframes": 4
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 9346,
+        "wordCount": 9267,
         "headings": 19
       },
-      "scrapedAt": "2026-12-24T19:47:56.528Z",
-      "hash": "278ca6a63e622430c45e6b9d24ec967f",
+      "scrapedAt": "2026-12-24T23:55:46.443Z",
+      "hash": "bdfce075b232dbd62410458d7c620722",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -903,11 +903,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 341,
+        "wordCount": 334,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:47:59.077Z",
-      "hash": "5157e0b3c0ef072b256f53f51591a898",
+      "scrapedAt": "2026-12-24T23:55:48.750Z",
+      "hash": "34b47970ed6590d8d15c4c05c056086a",
       "scores": {
         "accessibility": 80,
         "seo": 85,
@@ -954,7 +954,7 @@
         "wordCount": 4745,
         "headings": 24
       },
-      "scrapedAt": "2026-12-24T19:48:01.598Z",
+      "scrapedAt": "2026-12-24T23:55:51.503Z",
       "hash": "d8838149c3a7d823ab9bc3e3699057ad",
       "scores": {
         "accessibility": 100,
@@ -990,7 +990,7 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 87,
+        "scripts": 90,
         "stylesheets": 2,
         "iframes": 2
       },
@@ -999,11 +999,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 5185,
+        "wordCount": 5191,
         "headings": 32
       },
-      "scrapedAt": "2026-12-24T19:48:03.878Z",
-      "hash": "892879e217da5cb4355d96f40f82edb8",
+      "scrapedAt": "2026-12-24T23:55:53.854Z",
+      "hash": "92948c5ea22cfc9152135b3c3211bf0b",
       "scores": {
         "accessibility": 95,
         "seo": 100,
@@ -1050,7 +1050,7 @@
         "wordCount": 141,
         "headings": 10
       },
-      "scrapedAt": "2026-12-24T19:48:05.511Z",
+      "scrapedAt": "2026-12-24T23:55:55.620Z",
       "hash": "5dbc4dde68b4da8a68e675d48d4a14f1",
       "scores": {
         "accessibility": 70,
@@ -1098,7 +1098,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-24T19:48:07.146Z",
+      "scrapedAt": "2026-12-24T23:55:57.265Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1146,7 +1146,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:48:08.773Z",
+      "scrapedAt": "2026-12-24T23:55:58.970Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -1191,11 +1191,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 8229,
+        "wordCount": 8218,
         "headings": 35
       },
-      "scrapedAt": "2026-12-24T19:48:10.870Z",
-      "hash": "4487ca043ddfd9c96bf85a3360170092",
+      "scrapedAt": "2026-12-24T23:56:01.973Z",
+      "hash": "f2e4b0de872cb2ab00b0749135e75369",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1242,7 +1242,7 @@
         "wordCount": 1406,
         "headings": 53
       },
-      "scrapedAt": "2026-12-24T19:48:13.286Z",
+      "scrapedAt": "2026-12-24T23:56:04.047Z",
       "hash": "e4dba190b926b94d4cda21e63850c471",
       "scores": {
         "accessibility": 100,
@@ -1290,7 +1290,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-24T19:48:15.265Z",
+      "scrapedAt": "2026-12-24T23:56:06.403Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1326,7 +1326,7 @@
         "ariaLandmarks": 9
       },
       "performance": {
-        "scripts": 16,
+        "scripts": 19,
         "stylesheets": 3,
         "iframes": 1
       },
@@ -1338,8 +1338,8 @@
         "wordCount": 1765,
         "headings": 63
       },
-      "scrapedAt": "2026-12-24T19:48:17.540Z",
-      "hash": "19683fa409faf8ba135d5c69df91511d",
+      "scrapedAt": "2026-12-24T23:56:08.895Z",
+      "hash": "6918556ff0f2f14b80c9691e48e19f21",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1374,7 +1374,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 67,
+        "scripts": 66,
         "stylesheets": 13,
         "iframes": 0
       },
@@ -1386,8 +1386,8 @@
         "wordCount": 5111,
         "headings": 12
       },
-      "scrapedAt": "2026-12-24T19:48:20.165Z",
-      "hash": "4a3c006bd6801ed3e6a2c6e305fc4c27",
+      "scrapedAt": "2026-12-24T23:56:11.558Z",
+      "hash": "00ecbc0763d49f55b0197665e101fb01",
       "scores": {
         "accessibility": 100,
         "seo": 85,
@@ -1434,7 +1434,7 @@
         "wordCount": 266,
         "headings": 2
       },
-      "scrapedAt": "2026-12-24T19:48:22.064Z",
+      "scrapedAt": "2026-12-24T23:56:13.417Z",
       "hash": "555aeccff920a7ebe66c6fdfe28ee98e",
       "scores": {
         "accessibility": 80,
@@ -1482,7 +1482,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-24T19:48:23.726Z",
+      "scrapedAt": "2026-12-24T23:56:15.137Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1530,7 +1530,7 @@
         "wordCount": 15,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:48:25.366Z",
+      "scrapedAt": "2026-12-24T23:56:16.775Z",
       "hash": "97b7769737ae66f2cb82c15b8a5e4c94",
       "scores": {
         "accessibility": 70,
@@ -1553,7 +1553,7 @@
         "metaDescription": "Médecins Sans Frontières/Doctors Without Borders (MSF) treats people where the need is greatest. We are an international medical humanitarian organisation. We",
         "h1Count": 1,
         "h2Count": 8,
-        "images": 27,
+        "images": 23,
         "imagesWithoutAlt": 1,
         "links": 163,
         "canonical": "https://www.doctorswithoutborders.org/",
@@ -1566,20 +1566,20 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 105,
+        "scripts": 104,
         "stylesheets": 8,
-        "iframes": 5
+        "iframes": 6
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2238,
+        "wordCount": 1953,
         "headings": 17
       },
-      "scrapedAt": "2026-12-24T19:48:27.542Z",
-      "hash": "aff1f95f743ca62d31e418d6418cc7b3",
+      "scrapedAt": "2026-12-24T23:56:19.020Z",
+      "hash": "53dea12019dbfc31ad334cfab0d99d03",
       "scores": {
         "accessibility": 95,
         "seo": 100,
@@ -1626,7 +1626,7 @@
         "wordCount": 109,
         "headings": 3
       },
-      "scrapedAt": "2026-12-24T19:48:29.363Z",
+      "scrapedAt": "2026-12-24T23:56:20.891Z",
       "hash": "1bb1eff565570f0c355fdf728042bbc1",
       "scores": {
         "accessibility": 100,
@@ -1674,7 +1674,7 @@
         "wordCount": 5753,
         "headings": 143
       },
-      "scrapedAt": "2026-12-24T19:48:31.292Z",
+      "scrapedAt": "2026-12-24T23:56:22.936Z",
       "hash": "0094f09991b6aee12efb188158a94387",
       "scores": {
         "accessibility": 100,
@@ -1710,7 +1710,7 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 70,
+        "scripts": 69,
         "stylesheets": 3,
         "iframes": 4
       },
@@ -1722,8 +1722,8 @@
         "wordCount": 2280,
         "headings": 28
       },
-      "scrapedAt": "2026-12-24T19:48:34.656Z",
-      "hash": "5b90a131ea9d0e3c8851da24d871b2a1",
+      "scrapedAt": "2026-12-24T23:56:26.007Z",
+      "hash": "98d2d211e5473a09c10b7bbdd4ef558a",
       "scores": {
         "accessibility": 85,
         "seo": 100,
@@ -1770,7 +1770,7 @@
         "wordCount": 1605,
         "headings": 23
       },
-      "scrapedAt": "2026-12-24T19:48:36.658Z",
+      "scrapedAt": "2026-12-24T23:56:28.082Z",
       "hash": "29f7277aac425f6ddad39e20d2162c64",
       "scores": {
         "accessibility": 100,
@@ -1806,7 +1806,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 26,
+        "scripts": 24,
         "stylesheets": 4,
         "iframes": 1
       },
@@ -1815,11 +1815,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1360,
+        "wordCount": 1359,
         "headings": 48
       },
-      "scrapedAt": "2026-12-24T19:48:39.849Z",
-      "hash": "7e4c58f6a6715bba4caa3d1340c2d475",
+      "scrapedAt": "2026-12-24T23:56:30.758Z",
+      "hash": "0ddb2b3dca5ff18a9be5a5c59934628b",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -1854,7 +1854,7 @@
         "ariaLandmarks": 7
       },
       "performance": {
-        "scripts": 50,
+        "scripts": 51,
         "stylesheets": 8,
         "iframes": 2
       },
@@ -1863,11 +1863,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1592,
+        "wordCount": 1584,
         "headings": 21
       },
-      "scrapedAt": "2026-12-24T19:48:42.498Z",
-      "hash": "e7ba63e0f6ad60c8dab579f83959128d",
+      "scrapedAt": "2026-12-24T23:56:33.222Z",
+      "hash": "fb2d0f7154953902d771c539b98127be",
       "scores": {
         "accessibility": 95,
         "seo": 80,
@@ -1882,40 +1882,40 @@
       "type": "ngo",
       "region": "international",
       "category": "environment",
-      "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
+      "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
       "description": "",
       "seo": {
-        "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
+        "title": "Be a Force for the Future | NRDCNRDC LogoClose searchSearchNRDCNRDCNRDCNRDCSearchNRDC LogoBack to topBack ButtonSearch IconFilter IconBack ButtonSearch IconFilter Icon",
         "metaDescription": "",
         "h1Count": 1,
-        "h2Count": 11,
-        "images": 21,
+        "h2Count": 10,
+        "images": 19,
         "imagesWithoutAlt": 0,
-        "links": 141,
+        "links": 139,
         "canonical": "https://www.nrdc.org/",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 51,
+        "formLabels": 45,
         "ariaLandmarks": 3
       },
       "performance": {
-        "scripts": 102,
+        "scripts": 94,
         "stylesheets": 21,
-        "iframes": 7
+        "iframes": 4
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 2744,
-        "headings": 35
+        "wordCount": 2351,
+        "headings": 29
       },
-      "scrapedAt": "2026-12-24T19:48:45.570Z",
-      "hash": "b5ddc37748697e92fa759f440515fdfe",
+      "scrapedAt": "2026-12-24T23:56:35.619Z",
+      "hash": "3be9d37aa4c3d173aa052db0ce06e986",
       "scores": {
         "accessibility": 100,
         "seo": 80,
@@ -1962,7 +1962,7 @@
         "wordCount": 2202,
         "headings": 40
       },
-      "scrapedAt": "2026-12-24T19:48:47.895Z",
+      "scrapedAt": "2026-12-24T23:56:38.049Z",
       "hash": "947826e46b0d98966df3c74cf6466a8d",
       "scores": {
         "accessibility": 80,
@@ -2010,7 +2010,7 @@
         "wordCount": 4636,
         "headings": 28
       },
-      "scrapedAt": "2026-12-24T19:48:50.000Z",
+      "scrapedAt": "2026-12-24T23:56:40.209Z",
       "hash": "ce72927438f91f9f4385686ee906f7e4",
       "scores": {
         "accessibility": 80,
@@ -2058,7 +2058,7 @@
         "wordCount": 2431,
         "headings": 29
       },
-      "scrapedAt": "2026-12-24T19:48:52.056Z",
+      "scrapedAt": "2026-12-24T23:56:42.547Z",
       "hash": "6b2206f15a9194d2add55690e61a9e60",
       "scores": {
         "accessibility": 100,
@@ -2106,7 +2106,7 @@
         "wordCount": 20752,
         "headings": 31
       },
-      "scrapedAt": "2026-12-24T19:48:55.172Z",
+      "scrapedAt": "2026-12-24T23:56:45.526Z",
       "hash": "a48e63acaf35392810c3e220f0af9a0f",
       "scores": {
         "accessibility": 100,
@@ -2129,8 +2129,8 @@
         "metaDescription": "Ocean Conservancy is a US-based organization that works globally to protect the ocean. Together, we are securing a healthy ocean and a thriving planet, forever and for everyone.",
         "h1Count": 2,
         "h2Count": 7,
-        "images": 52,
-        "imagesWithoutAlt": 9,
+        "images": 50,
+        "imagesWithoutAlt": 7,
         "links": 90,
         "canonical": "https://oceanconservancy.org/",
         "ogTitle": "Homepage",
@@ -2142,7 +2142,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 80,
+        "scripts": 74,
         "stylesheets": 16,
         "iframes": 4
       },
@@ -2151,11 +2151,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1184,
+        "wordCount": 1111,
         "headings": 25
       },
-      "scrapedAt": "2026-12-24T19:48:57.403Z",
-      "hash": "dba464a46cafbbf646c2cfbcde83538b",
+      "scrapedAt": "2026-12-24T23:56:47.671Z",
+      "hash": "235f51849cf078a29ceb19decc9151cd",
       "scores": {
         "accessibility": 50,
         "seo": 100,
@@ -2190,7 +2190,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 69,
+        "scripts": 65,
         "stylesheets": 1,
         "iframes": 5
       },
@@ -2202,8 +2202,8 @@
         "wordCount": 9065,
         "headings": 20
       },
-      "scrapedAt": "2026-12-24T19:49:00.100Z",
-      "hash": "cb628e310ca6e41ea50afb530cadb52e",
+      "scrapedAt": "2026-12-24T23:56:50.046Z",
+      "hash": "8fbfbad64ec7a87542948fca47d447e0",
       "scores": {
         "accessibility": 80,
         "seo": 100,
@@ -2250,7 +2250,7 @@
         "wordCount": 351,
         "headings": 9
       },
-      "scrapedAt": "2026-12-24T19:49:02.050Z",
+      "scrapedAt": "2026-12-24T23:56:52.163Z",
       "hash": "f049de3e1975330daa7a91448b46dd0a",
       "scores": {
         "accessibility": 90,
@@ -2272,22 +2272,22 @@
         "title": "Earth Day: The Official Site | EARTHDAY.ORG",
         "metaDescription": "Visit the official Earth Day site to learn about the world's largest environmental movement and what you can do to make every day Earth Day.",
         "h1Count": 1,
-        "h2Count": 8,
+        "h2Count": 9,
         "images": 22,
         "imagesWithoutAlt": 4,
-        "links": 127,
+        "links": 128,
         "canonical": "https://www.earthday.org/",
         "ogTitle": "Earth Day: The Official Site | EARTHDAY.ORG",
         "schemaOrg": true
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
+        "formLabels": 4,
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 38,
-        "stylesheets": 20,
+        "scripts": 41,
+        "stylesheets": 21,
         "iframes": 5
       },
       "security": {
@@ -2295,11 +2295,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1836,
-        "headings": 19
+        "wordCount": 1273,
+        "headings": 20
       },
-      "scrapedAt": "2026-12-24T19:49:04.083Z",
-      "hash": "b39a5780bf445c196fb16e93bf8428ab",
+      "scrapedAt": "2026-12-24T23:56:54.531Z",
+      "hash": "e2ab365c6897419f57306468c3ac06d8",
       "scores": {
         "accessibility": 60,
         "seo": 100,
@@ -2346,7 +2346,7 @@
         "wordCount": 2817,
         "headings": 49
       },
-      "scrapedAt": "2026-12-24T19:49:06.007Z",
+      "scrapedAt": "2026-12-24T23:56:56.479Z",
       "hash": "7c9412d063bfe6b89980acf66ec70f74",
       "scores": {
         "accessibility": 100,
@@ -2394,7 +2394,7 @@
         "wordCount": 2817,
         "headings": 49
       },
-      "scrapedAt": "2026-12-24T19:49:08.053Z",
+      "scrapedAt": "2026-12-24T23:56:58.676Z",
       "hash": "7c9412d063bfe6b89980acf66ec70f74",
       "scores": {
         "accessibility": 100,
@@ -2430,7 +2430,7 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 17,
+        "scripts": 18,
         "stylesheets": 16,
         "iframes": 0
       },
@@ -2442,8 +2442,8 @@
         "wordCount": 3576,
         "headings": 37
       },
-      "scrapedAt": "2026-12-24T19:49:10.001Z",
-      "hash": "1f4ef04fbd2754876564966251ee35cf",
+      "scrapedAt": "2026-12-24T23:57:00.675Z",
+      "hash": "ca321cc6fdaa01158aad71a4ca973c80",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -2458,28 +2458,28 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Apple Card",
-      "description": "Sign in to view your Apple Card balances, Apple Card Monthly Installments, make payments, and download your monthly statements.",
+      "title": "No title",
+      "description": "",
       "seo": {
-        "title": "Apple Card",
-        "metaDescription": "Sign in to view your Apple Card balances, Apple Card Monthly Installments, make payments, and download your monthly statements.",
+        "title": "",
+        "metaDescription": "",
         "h1Count": 0,
         "h2Count": 0,
-        "images": 3,
+        "images": 0,
         "imagesWithoutAlt": 0,
-        "links": 4,
+        "links": 0,
         "canonical": "",
-        "ogTitle": "Apple Card",
+        "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
-        "hasLangAttr": true,
+        "hasLangAttr": false,
         "formLabels": 0,
-        "ariaLandmarks": 1
+        "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 3,
-        "stylesheets": 2,
+        "scripts": 0,
+        "stylesheets": 0,
         "iframes": 0
       },
       "security": {
@@ -2487,17 +2487,17 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 30,
+        "wordCount": 0,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:49:11.940Z",
-      "hash": "52979af8c894cf046ce27bbdb0405435",
+      "scrapedAt": "2026-12-24T23:57:02.291Z",
+      "hash": "d3e5c4fd7ac6700e59694e509b6a20fd",
       "scores": {
-        "accessibility": 100,
-        "seo": 70,
+        "accessibility": 70,
+        "seo": 35,
         "performance": 100,
         "security": 100,
-        "overall": 93
+        "overall": 76
       }
     },
     {
@@ -2538,7 +2538,7 @@
         "wordCount": 1133,
         "headings": 24
       },
-      "scrapedAt": "2026-12-24T19:49:13.828Z",
+      "scrapedAt": "2026-12-24T23:57:04.253Z",
       "hash": "39ea9f33fe8fab5dfc7ecc78946926dd",
       "scores": {
         "accessibility": 80,
@@ -2586,7 +2586,7 @@
         "wordCount": 2454,
         "headings": 53
       },
-      "scrapedAt": "2026-12-24T19:49:22.719Z",
+      "scrapedAt": "2026-12-24T23:57:13.176Z",
       "hash": "43fe88cf4552a6a5395f4c125b920281",
       "scores": {
         "accessibility": 80,
@@ -2634,7 +2634,7 @@
         "wordCount": 11026,
         "headings": 85
       },
-      "scrapedAt": "2026-12-24T19:49:25.305Z",
+      "scrapedAt": "2026-12-24T23:57:15.985Z",
       "hash": "f2e9dbb18fae5336e96abaf1f7c73bee",
       "scores": {
         "accessibility": 100,
@@ -2656,10 +2656,10 @@
         "title": "‎Today for iPhone - App Store",
         "metaDescription": "",
         "h1Count": 1,
-        "h2Count": 13,
-        "images": 209,
+        "h2Count": 14,
+        "images": 143,
         "imagesWithoutAlt": 0,
-        "links": 331,
+        "links": 339,
         "canonical": "https://apps.apple.com/us/iphone/today",
         "ogTitle": "",
         "schemaOrg": false
@@ -2679,11 +2679,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1348,
-        "headings": 14
+        "wordCount": 1341,
+        "headings": 15
       },
-      "scrapedAt": "2026-12-24T19:49:27.291Z",
-      "hash": "96cebb7acde2bef8be94e1992b7b7c8c",
+      "scrapedAt": "2026-12-24T23:57:18.082Z",
+      "hash": "548d6f342c2fcec1bad180c265ee2d24",
       "scores": {
         "accessibility": 80,
         "seo": 80,
@@ -2730,7 +2730,7 @@
         "wordCount": 7536,
         "headings": 4
       },
-      "scrapedAt": "2026-12-24T19:49:31.299Z",
+      "scrapedAt": "2026-12-24T23:57:21.363Z",
       "hash": "1ce520993404ef5b7cec12fcea953ad4",
       "scores": {
         "accessibility": 100,
@@ -2778,7 +2778,7 @@
         "wordCount": 209,
         "headings": 4
       },
-      "scrapedAt": "2026-12-24T19:49:33.276Z",
+      "scrapedAt": "2026-12-24T23:57:23.360Z",
       "hash": "59d6a2fe2819a54eaedab419573c1c64",
       "scores": {
         "accessibility": 75,
@@ -2814,7 +2814,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 115,
+        "scripts": 113,
         "stylesheets": 34,
         "iframes": 2
       },
@@ -2826,8 +2826,8 @@
         "wordCount": 2754,
         "headings": 88
       },
-      "scrapedAt": "2026-12-24T19:49:38.921Z",
-      "hash": "6a0738e506e4fa5c636eb57d60441598",
+      "scrapedAt": "2026-12-24T23:57:29.191Z",
+      "hash": "4ca45b40e2dcfabd3d90c965a18fde20",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2851,7 +2851,7 @@
         "h2Count": 4,
         "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 129,
+        "links": 130,
         "canonical": "https://copilot.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -2862,7 +2862,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 34,
+        "scripts": 36,
         "stylesheets": 4,
         "iframes": 0
       },
@@ -2871,11 +2871,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 12608,
+        "wordCount": 13792,
         "headings": 23
       },
-      "scrapedAt": "2026-12-24T19:49:40.938Z",
-      "hash": "ddd1a424430a0dcba29ba2372a1e291a",
+      "scrapedAt": "2026-12-24T23:57:31.273Z",
+      "hash": "0a09fcb351c45984ec33eff71b51157b",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -2922,7 +2922,7 @@
         "wordCount": 2891,
         "headings": 30
       },
-      "scrapedAt": "2026-12-24T19:49:43.498Z",
+      "scrapedAt": "2026-12-24T23:57:34.323Z",
       "hash": "dc9b0369c58548ddd3c991366a5699fe",
       "scores": {
         "accessibility": 100,
@@ -2944,7 +2944,7 @@
         "title": "Microsoft SupportYour Privacy Choices Opt-Out Icon",
         "metaDescription": "Microsoft Support is here to help you with Microsoft products. Find how-to articles, videos, and training for Microsoft Copilot, Microsoft 365, Windows 11, Surface, and more.",
         "h1Count": 1,
-        "h2Count": 8,
+        "h2Count": 2,
         "images": 15,
         "imagesWithoutAlt": 14,
         "links": 103,
@@ -2955,23 +2955,23 @@
       "accessibility": {
         "hasLangAttr": true,
         "formLabels": 0,
-        "ariaLandmarks": 2
+        "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 14,
+        "scripts": 15,
         "stylesheets": 8,
-        "iframes": 2
+        "iframes": 1
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 694,
-        "headings": 23
+        "wordCount": 788,
+        "headings": 17
       },
-      "scrapedAt": "2026-12-24T19:49:45.399Z",
-      "hash": "160c882b9854013f2cbc0063d979637b",
+      "scrapedAt": "2026-12-24T23:57:36.251Z",
+      "hash": "629fe4699c37010cdd5d3c1b3d41a245",
       "scores": {
         "accessibility": 70,
         "seo": 95,
@@ -3018,7 +3018,7 @@
         "wordCount": 6,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:49:47.281Z",
+      "scrapedAt": "2026-12-24T23:57:38.198Z",
       "hash": "b4a5f79773724e07db251dbe456bceef",
       "scores": {
         "accessibility": 80,
@@ -3054,7 +3054,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 13,
+        "scripts": 14,
         "stylesheets": 1,
         "iframes": 0
       },
@@ -3066,8 +3066,8 @@
         "wordCount": 2010,
         "headings": 92
       },
-      "scrapedAt": "2026-12-24T19:49:50.348Z",
-      "hash": "ff46280b47955134c11e59155f5364c8",
+      "scrapedAt": "2026-12-24T23:57:41.369Z",
+      "hash": "09f572cb1709df525914fdcbcb08af39",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -3114,7 +3114,7 @@
         "wordCount": 445,
         "headings": 6
       },
-      "scrapedAt": "2026-12-24T19:49:52.096Z",
+      "scrapedAt": "2026-12-24T23:57:43.577Z",
       "hash": "1783c00aa671204f1ca505901ab7089b",
       "scores": {
         "accessibility": 70,
@@ -3150,7 +3150,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 120,
+        "scripts": 79,
         "stylesheets": 62,
         "iframes": 0
       },
@@ -3159,11 +3159,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 23891,
+        "wordCount": 23909,
         "headings": 23
       },
-      "scrapedAt": "2026-12-24T19:49:58.966Z",
-      "hash": "92bb96ae3ddf624b9d401cf53923410e",
+      "scrapedAt": "2026-12-24T23:57:49.836Z",
+      "hash": "7903e489555caf0c79c4202ccbdc2406",
       "scores": {
         "accessibility": 80,
         "seo": 95,
@@ -3210,7 +3210,7 @@
         "wordCount": 48,
         "headings": 2
       },
-      "scrapedAt": "2026-12-24T19:50:00.556Z",
+      "scrapedAt": "2026-12-24T23:57:51.501Z",
       "hash": "b4e6d42ddb3de2a23ff59be46d7975e2",
       "scores": {
         "accessibility": 70,
@@ -3258,7 +3258,7 @@
         "wordCount": 1837,
         "headings": 23
       },
-      "scrapedAt": "2026-12-24T19:50:02.530Z",
+      "scrapedAt": "2026-12-24T23:57:53.585Z",
       "hash": "659b646996c27f2d77808a9537539efa",
       "scores": {
         "accessibility": 100,
@@ -3306,7 +3306,7 @@
         "wordCount": 3707,
         "headings": 49
       },
-      "scrapedAt": "2026-12-24T19:50:05.016Z",
+      "scrapedAt": "2026-12-24T23:57:55.816Z",
       "hash": "5ca255f6096efaed0d15d1718f2bc763",
       "scores": {
         "accessibility": 80,
@@ -3342,7 +3342,7 @@
         "ariaLandmarks": 1
       },
       "performance": {
-        "scripts": 17,
+        "scripts": 15,
         "stylesheets": 4,
         "iframes": 5
       },
@@ -3354,8 +3354,8 @@
         "wordCount": 1331,
         "headings": 28
       },
-      "scrapedAt": "2026-12-24T19:50:07.402Z",
-      "hash": "14479f395ce7a9d2ec0c76a93a912304",
+      "scrapedAt": "2026-12-24T23:57:58.501Z",
+      "hash": "e80e97beea174da73eb56f25dd06c46a",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -3402,7 +3402,7 @@
         "wordCount": 3867,
         "headings": 67
       },
-      "scrapedAt": "2026-12-24T19:50:10.598Z",
+      "scrapedAt": "2026-12-24T23:58:01.475Z",
       "hash": "fb07dc3803c145ee29ac5e92b5632d4b",
       "scores": {
         "accessibility": 100,
@@ -3438,7 +3438,7 @@
         "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 41,
+        "scripts": 40,
         "stylesheets": 8,
         "iframes": 2
       },
@@ -3450,8 +3450,8 @@
         "wordCount": 482,
         "headings": 8
       },
-      "scrapedAt": "2026-12-24T19:50:12.970Z",
-      "hash": "3e57502d48e77523ba041c1b20ed6361",
+      "scrapedAt": "2026-12-24T23:58:03.885Z",
+      "hash": "fb1f037963141034648011d5430c9687",
       "scores": {
         "accessibility": 90,
         "seo": 95,
@@ -3498,7 +3498,7 @@
         "wordCount": 3707,
         "headings": 49
       },
-      "scrapedAt": "2026-12-24T19:50:15.382Z",
+      "scrapedAt": "2026-12-24T23:58:06.097Z",
       "hash": "5ca255f6096efaed0d15d1718f2bc763",
       "scores": {
         "accessibility": 80,
@@ -3546,7 +3546,7 @@
         "wordCount": 8751,
         "headings": 7
       },
-      "scrapedAt": "2026-12-24T19:50:17.742Z",
+      "scrapedAt": "2026-12-24T23:58:08.259Z",
       "hash": "c2d53a4d12468df6f4dea1d21b795e19",
       "scores": {
         "accessibility": 100,
@@ -3594,7 +3594,7 @@
         "wordCount": 46914,
         "headings": 169
       },
-      "scrapedAt": "2026-12-24T19:50:20.184Z",
+      "scrapedAt": "2026-12-24T23:58:10.669Z",
       "hash": "68ec942f12ed797eb4a4b0e7a2cb5794",
       "scores": {
         "accessibility": 70,
@@ -3642,7 +3642,7 @@
         "wordCount": 3854,
         "headings": 2
       },
-      "scrapedAt": "2026-12-24T19:50:22.509Z",
+      "scrapedAt": "2026-12-24T23:58:13.224Z",
       "hash": "cf592b6218d3ab9e6818b4a2750cc084",
       "scores": {
         "accessibility": 80,
@@ -3687,11 +3687,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1878,
+        "wordCount": 1839,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:50:24.586Z",
-      "hash": "aaf94d9559d95a473eedec187c9b6d31",
+      "scrapedAt": "2026-12-24T23:58:15.313Z",
+      "hash": "dd1e2860f5190c83016324fc26c0b402",
       "scores": {
         "accessibility": 100,
         "seo": 70,
@@ -3738,7 +3738,7 @@
         "wordCount": 460,
         "headings": 12
       },
-      "scrapedAt": "2026-12-24T19:50:26.557Z",
+      "scrapedAt": "2026-12-24T23:58:17.365Z",
       "hash": "d5e51e3dab70ca08c772ad2aeddd6dce",
       "scores": {
         "accessibility": 80,
@@ -3786,7 +3786,7 @@
         "wordCount": 280,
         "headings": 15
       },
-      "scrapedAt": "2026-12-24T19:50:28.392Z",
+      "scrapedAt": "2026-12-24T23:58:19.217Z",
       "hash": "f4e9ec39c75a5f2704a29104d224bde2",
       "scores": {
         "accessibility": 80,
@@ -3834,7 +3834,7 @@
         "wordCount": 14,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:50:30.399Z",
+      "scrapedAt": "2026-12-24T23:58:21.217Z",
       "hash": "15bba9bcda973ff47a6b2489d4e79470",
       "scores": {
         "accessibility": 100,
@@ -3857,9 +3857,9 @@
         "metaDescription": "With telehealth, in-person care, and online prescriptions, Amazon Health is here to make it easier and more affordable to get and stay healthy.",
         "h1Count": 4,
         "h2Count": 6,
-        "images": 29,
-        "imagesWithoutAlt": 12,
-        "links": 79,
+        "images": 27,
+        "imagesWithoutAlt": 10,
+        "links": 77,
         "canonical": "https://health.amazon.com",
         "ogTitle": "",
         "schemaOrg": false
@@ -3879,11 +3879,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1804,
+        "wordCount": 1786,
         "headings": 11
       },
-      "scrapedAt": "2026-12-24T19:50:32.798Z",
-      "hash": "4ffd227c75c3086e91926fa6ef9ffe52",
+      "scrapedAt": "2026-12-24T23:58:23.486Z",
+      "hash": "ede7e89e21abe589234eb90d4c0a873c",
       "scores": {
         "accessibility": 70,
         "seo": 95,
@@ -3930,7 +3930,7 @@
         "wordCount": 4981,
         "headings": 19
       },
-      "scrapedAt": "2026-12-24T19:50:35.154Z",
+      "scrapedAt": "2026-12-24T23:58:25.821Z",
       "hash": "d352ba6106d4e1454213880addec4877",
       "scores": {
         "accessibility": 70,
@@ -3975,11 +3975,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3974,
+        "wordCount": 3929,
         "headings": 22
       },
-      "scrapedAt": "2026-12-24T19:50:37.951Z",
-      "hash": "0b5f0d7af6bc2c681875dc4cf12daf4e",
+      "scrapedAt": "2026-12-24T23:58:28.736Z",
+      "hash": "004dd97fd1102c319f96a995bd7dffa8",
       "scores": {
         "accessibility": 80,
         "seo": 95,
@@ -4026,7 +4026,7 @@
         "wordCount": 3861,
         "headings": 4
       },
-      "scrapedAt": "2026-12-24T19:50:39.717Z",
+      "scrapedAt": "2026-12-24T23:58:30.661Z",
       "hash": "2b19d5ff3ccd950386a7d5ec2db39827",
       "scores": {
         "accessibility": 95,
@@ -4074,7 +4074,7 @@
         "wordCount": 2339,
         "headings": 37
       },
-      "scrapedAt": "2026-12-24T19:50:43.525Z",
+      "scrapedAt": "2026-12-24T23:58:34.292Z",
       "hash": "26f3ff9159659fffba2dbf7c66878729",
       "scores": {
         "accessibility": 80,
@@ -4122,7 +4122,7 @@
         "wordCount": 2336,
         "headings": 7
       },
-      "scrapedAt": "2026-12-24T19:50:45.915Z",
+      "scrapedAt": "2026-12-24T23:58:36.701Z",
       "hash": "3bd2512000501aefb369643e7497b796",
       "scores": {
         "accessibility": 80,
@@ -4158,7 +4158,7 @@
         "ariaLandmarks": 0
       },
       "performance": {
-        "scripts": 42,
+        "scripts": 43,
         "stylesheets": 2,
         "iframes": 3
       },
@@ -4167,11 +4167,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 3998,
+        "wordCount": 3939,
         "headings": 53
       },
-      "scrapedAt": "2026-12-24T19:50:48.230Z",
-      "hash": "db09b1546e353b88cec4d3c68925f7e8",
+      "scrapedAt": "2026-12-24T23:58:38.925Z",
+      "hash": "d6499d5d361dacf3c05226561aa6a54c",
       "scores": {
         "accessibility": 50,
         "seo": 95,
@@ -4218,7 +4218,7 @@
         "wordCount": 1250,
         "headings": 13
       },
-      "scrapedAt": "2026-12-24T19:50:50.649Z",
+      "scrapedAt": "2026-12-24T23:58:41.399Z",
       "hash": "70464a11dde97fdacf11e7f170a64772",
       "scores": {
         "accessibility": 50,
@@ -4266,7 +4266,7 @@
         "wordCount": 392,
         "headings": 2
       },
-      "scrapedAt": "2026-12-24T19:50:52.667Z",
+      "scrapedAt": "2026-12-24T23:58:43.465Z",
       "hash": "ad6835480f37e3a9222d073e649ca954",
       "scores": {
         "accessibility": 70,
@@ -4302,7 +4302,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 35,
+        "scripts": 34,
         "stylesheets": 2,
         "iframes": 0
       },
@@ -4314,8 +4314,8 @@
         "wordCount": 7219,
         "headings": 32
       },
-      "scrapedAt": "2026-12-24T19:50:54.942Z",
-      "hash": "5607178e595a81f3bff92aa771d759d3",
+      "scrapedAt": "2026-12-24T23:58:45.737Z",
+      "hash": "20c6f06e006bac4adbb9d6a7537f6fd5",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -4362,7 +4362,7 @@
         "wordCount": 404,
         "headings": 10
       },
-      "scrapedAt": "2026-12-24T19:50:57.987Z",
+      "scrapedAt": "2026-12-24T23:58:48.537Z",
       "hash": "1e435553d4cdfa28b30ebfdeb4cc0a53",
       "scores": {
         "accessibility": 50,
@@ -4410,7 +4410,7 @@
         "wordCount": 796,
         "headings": 14
       },
-      "scrapedAt": "2026-12-24T19:51:01.592Z",
+      "scrapedAt": "2026-12-24T23:58:51.746Z",
       "hash": "aa1ec09d27bc34a077015513ca42058f",
       "scores": {
         "accessibility": 75,
@@ -4458,7 +4458,7 @@
         "wordCount": 727,
         "headings": 1
       },
-      "scrapedAt": "2026-12-24T19:51:03.724Z",
+      "scrapedAt": "2026-12-24T23:58:53.710Z",
       "hash": "732acfef185287a3cd0fb78e085887ff",
       "scores": {
         "accessibility": 90,
@@ -4506,7 +4506,7 @@
         "wordCount": 1039,
         "headings": 15
       },
-      "scrapedAt": "2026-12-24T19:51:05.707Z",
+      "scrapedAt": "2026-12-24T23:58:55.663Z",
       "hash": "79bc00cec7742b3805f57ade70dfa7a1",
       "scores": {
         "accessibility": 100,
@@ -4531,7 +4531,7 @@
         "h2Count": 4,
         "images": 13,
         "imagesWithoutAlt": 0,
-        "links": 130,
+        "links": 129,
         "canonical": "https://copilot.com",
         "ogTitle": "",
         "schemaOrg": true
@@ -4542,7 +4542,7 @@
         "ariaLandmarks": 2
       },
       "performance": {
-        "scripts": 36,
+        "scripts": 34,
         "stylesheets": 4,
         "iframes": 0
       },
@@ -4551,11 +4551,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 13791,
+        "wordCount": 12608,
         "headings": 23
       },
-      "scrapedAt": "2026-12-24T19:51:07.617Z",
-      "hash": "3b2d16ff724e02b763cd3461c83c3f5b",
+      "scrapedAt": "2026-12-24T23:58:57.534Z",
+      "hash": "ddd1a424430a0dcba29ba2372a1e291a",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -4602,7 +4602,7 @@
         "wordCount": 7121,
         "headings": 70
       },
-      "scrapedAt": "2026-12-24T19:51:09.870Z",
+      "scrapedAt": "2026-12-24T23:58:59.706Z",
       "hash": "a2c0a532951eebef483c549f9949a287",
       "scores": {
         "accessibility": 100,
@@ -4624,10 +4624,10 @@
         "title": "Find Locations",
         "metaDescription": "Place to find locations for apple products",
         "h1Count": 1,
-        "h2Count": 36,
+        "h2Count": 37,
         "images": 3,
         "imagesWithoutAlt": 0,
-        "links": 305,
+        "links": 310,
         "canonical": "https://locate.apple.com/",
         "ogTitle": "",
         "schemaOrg": false
@@ -4647,11 +4647,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 1060,
-        "headings": 48
+        "wordCount": 1103,
+        "headings": 49
       },
-      "scrapedAt": "2026-12-24T19:51:11.793Z",
-      "hash": "c4a910adbcb18669c64d389d2ac6fb61",
+      "scrapedAt": "2026-12-24T23:59:01.675Z",
+      "hash": "8b64b3e467c1ba1c9c37a1faddede752",
       "scores": {
         "accessibility": 100,
         "seo": 95,
@@ -4673,7 +4673,7 @@
         "metaDescription": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
         "h1Count": 1,
         "h2Count": 29,
-        "images": 45,
+        "images": 46,
         "imagesWithoutAlt": 0,
         "links": 137,
         "canonical": "https://www.microsoft.com/en-us",
@@ -4695,11 +4695,11 @@
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 5238,
+        "wordCount": 5237,
         "headings": 34
       },
-      "scrapedAt": "2026-12-24T19:51:15.600Z",
-      "hash": "add6fe0b8e5e878d9d54e895492d23c5",
+      "scrapedAt": "2026-12-24T23:59:05.895Z",
+      "hash": "4130137ed52e183a5e32a16361cd5e80",
       "scores": {
         "accessibility": 100,
         "seo": 100,
@@ -4746,7 +4746,7 @@
         "wordCount": 21,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:51:18.141Z",
+      "scrapedAt": "2026-12-24T23:59:08.331Z",
       "hash": "c8f83bc5bc4ce4362745518bdaffc5ff",
       "scores": {
         "accessibility": 95,
@@ -4794,7 +4794,7 @@
         "wordCount": 1428,
         "headings": 11
       },
-      "scrapedAt": "2026-12-24T19:51:20.256Z",
+      "scrapedAt": "2026-12-24T23:59:10.216Z",
       "hash": "6b66955594009eee9adef4f15aecb150",
       "scores": {
         "accessibility": 100,
@@ -4842,7 +4842,7 @@
         "wordCount": 4005,
         "headings": 81
       },
-      "scrapedAt": "2026-12-24T19:51:22.180Z",
+      "scrapedAt": "2026-12-24T23:59:12.144Z",
       "hash": "c5fff80311594b69b95c5461345d0e2b",
       "scores": {
         "accessibility": 80,
@@ -4890,7 +4890,7 @@
         "wordCount": 0,
         "headings": 0
       },
-      "scrapedAt": "2026-12-24T19:51:24.312Z",
+      "scrapedAt": "2026-12-24T23:59:14.504Z",
       "hash": "d55d0bce0ad1c2c4d658303d048a8086",
       "scores": {
         "accessibility": 80,
@@ -4938,7 +4938,7 @@
         "wordCount": 1426,
         "headings": 35
       },
-      "scrapedAt": "2026-12-24T19:51:26.253Z",
+      "scrapedAt": "2026-12-24T23:59:16.494Z",
       "hash": "4268759f6231dda341ec766f618aa0f2",
       "scores": {
         "accessibility": 100,
@@ -4986,7 +4986,7 @@
         "wordCount": 343,
         "headings": 10
       },
-      "scrapedAt": "2026-12-24T19:51:28.792Z",
+      "scrapedAt": "2026-12-24T23:59:18.967Z",
       "hash": "33e45485dcc622f6dc4c29e2de555b9e",
       "scores": {
         "accessibility": 80,
@@ -5034,7 +5034,7 @@
         "wordCount": 1490,
         "headings": 122
       },
-      "scrapedAt": "2026-12-24T19:51:31.149Z",
+      "scrapedAt": "2026-12-24T23:59:21.306Z",
       "hash": "e7dd0261ab3e0123f5334de43c8a69ed",
       "scores": {
         "accessibility": 80,
@@ -5050,46 +5050,46 @@
       "type": "enterprise",
       "region": "international",
       "category": "general",
-      "title": "Amazon.ca",
-      "description": "",
+      "title": "Amazon.ca: Low Prices – Fast Shipping – Millions of Items",
+      "description": "Canada’s largest online retailer. Free Shipping on eligible orders. Easy Returns. Shop now for Electronics, Books, Apparel & much more. Try Prime for free.",
       "seo": {
-        "title": "Amazon.ca",
-        "metaDescription": "",
+        "title": "Amazon.ca: Low Prices – Fast Shipping – Millions of Items",
+        "metaDescription": "Canada’s largest online retailer. Free Shipping on eligible orders. Easy Returns. Shop now for Electronics, Books, Apparel & much more. Try Prime for free.",
         "h1Count": 0,
-        "h2Count": 0,
-        "images": 0,
+        "h2Count": 4,
+        "images": 77,
         "imagesWithoutAlt": 0,
-        "links": 2,
-        "canonical": "",
+        "links": 221,
+        "canonical": "https://www.amazon.ca/",
         "ogTitle": "",
         "schemaOrg": false
       },
       "accessibility": {
         "hasLangAttr": true,
-        "formLabels": 0,
-        "ariaLandmarks": 0
+        "formLabels": 8,
+        "ariaLandmarks": 4
       },
       "performance": {
-        "scripts": 0,
-        "stylesheets": 1,
-        "iframes": 0
+        "scripts": 138,
+        "stylesheets": 8,
+        "iframes": 1
       },
       "security": {
         "isHttps": true,
         "mixedContent": 0
       },
       "content": {
-        "wordCount": 23,
-        "headings": 1
+        "wordCount": 13252,
+        "headings": 22
       },
-      "scrapedAt": "2026-12-24T19:51:32.813Z",
-      "hash": "fe06a898bb9769e4a501e468dd3348a6",
+      "scrapedAt": "2026-12-24T23:59:23.733Z",
+      "hash": "75dff75613536cda82578ebbd1a78da0",
       "scores": {
-        "accessibility": 80,
-        "seo": 55,
-        "performance": 100,
+        "accessibility": 100,
+        "seo": 80,
+        "performance": 80,
         "security": 100,
-        "overall": 84
+        "overall": 90
       }
     }
   ]
