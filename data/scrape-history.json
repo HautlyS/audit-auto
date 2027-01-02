@@ -1,6 +1,6 @@
 {
   "https://www.apple.com": {
-    "hash": "3e79c0a237758fc8619deae5f0c40d91",
+    "hash": "cd65a8328c6dcfc07ebc09e8e64392a7",
     "scores": {
       "accessibility": 100,
       "seo": 85,
@@ -8,11 +8,11 @@
       "security": 100,
       "overall": 96
     },
-    "scrapedAt": "2027-01-02T04:56:37.317Z",
+    "scrapedAt": "2027-01-02T13:03:43.133Z",
     "name": "Apple"
   },
   "https://www.microsoft.com": {
-    "hash": "d6d2b4d51ad6c6a32dfb5ff599a6123d",
+    "hash": "3e0f68156d1a8ab005c213a21f4742a5",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -20,19 +20,19 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:56:40.801Z",
+    "scrapedAt": "2027-01-02T13:03:46.546Z",
     "name": "Microsoft"
   },
   "https://www.amazon.com": {
-    "hash": "6b5a20f1a15801788b834d996e50ef6d",
+    "hash": "6788108af8021232079491ed69717a09",
     "scores": {
-      "accessibility": 80,
-      "seo": 55,
-      "performance": 100,
+      "accessibility": 100,
+      "seo": 80,
+      "performance": 80,
       "security": 100,
-      "overall": 84
+      "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:56:42.462Z",
+    "scrapedAt": "2027-01-02T13:03:48.977Z",
     "name": "Amazon"
   },
   "https://about.google": {
@@ -44,7 +44,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:56:44.176Z",
+    "scrapedAt": "2027-01-02T13:03:50.733Z",
     "name": "Google"
   },
   "https://www.tesla.com": {
@@ -56,19 +56,19 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:56:45.786Z",
+    "scrapedAt": "2027-01-02T13:03:52.352Z",
     "name": "Tesla"
   },
   "https://www.jpmorganchase.com": {
-    "hash": "d613cd6e6a4c7d9fbd396a079e156c02",
+    "hash": "5a835f8b874c8dd6975713ea866b234d",
     "scores": {
       "accessibility": 60,
       "seo": 80,
-      "performance": 80,
+      "performance": 100,
       "security": 100,
-      "overall": 80
+      "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:56:48.298Z",
+    "scrapedAt": "2027-01-02T13:03:54.477Z",
     "name": "JPMorgan Chase"
   },
   "https://www.visa.com": {
@@ -80,11 +80,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:56:50.401Z",
+    "scrapedAt": "2027-01-02T13:03:56.592Z",
     "name": "Visa"
   },
   "https://www.walmart.com": {
-    "hash": "b211e820e583e5db27a16ea45e86300b",
+    "hash": "0ce9b62b344227432e07e55a517db687",
     "scores": {
       "accessibility": 80,
       "seo": 100,
@@ -92,19 +92,19 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:56:52.812Z",
+    "scrapedAt": "2027-01-02T13:03:58.718Z",
     "name": "Walmart"
   },
   "https://www.unitedhealthgroup.com": {
-    "hash": "67666b01f37c4e990d3bc0ff3081c15f",
+    "hash": "f0e4f1e49ca72f4753637328e466e462",
     "scores": {
-      "accessibility": 75,
+      "accessibility": 65,
       "seo": 100,
       "performance": 80,
       "security": 100,
-      "overall": 89
+      "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:56:55.103Z",
+    "scrapedAt": "2027-01-02T13:04:01.104Z",
     "name": "UnitedHealth"
   },
   "https://www.exxonmobil.com": {
@@ -116,7 +116,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:56:57.210Z",
+    "scrapedAt": "2027-01-02T13:04:02.748Z",
     "name": "ExxonMobil"
   },
   "https://about.meta.com": {
@@ -128,11 +128,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:57:00.012Z",
+    "scrapedAt": "2027-01-02T13:04:05.564Z",
     "name": "Meta"
   },
   "https://www.netflix.com": {
-    "hash": "4bd1e891ed948e9bd8f050117b458863",
+    "hash": "c73872f74c9c8c8e66683df3d5b7fc51",
     "scores": {
       "accessibility": 95,
       "seo": 85,
@@ -140,7 +140,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:02.908Z",
+    "scrapedAt": "2027-01-02T13:04:08.418Z",
     "name": "Netflix"
   },
   "https://www.salesforce.com": {
@@ -152,7 +152,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:06.174Z",
+    "scrapedAt": "2027-01-02T13:04:11.655Z",
     "name": "Salesforce"
   },
   "https://www.sap.com": {
@@ -164,7 +164,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:07.790Z",
+    "scrapedAt": "2027-01-02T13:04:13.266Z",
     "name": "SAP"
   },
   "https://www.siemens.com": {
@@ -176,7 +176,7 @@
       "security": 100,
       "overall": 88
     },
-    "scrapedAt": "2027-01-02T04:57:10.259Z",
+    "scrapedAt": "2027-01-02T13:04:15.156Z",
     "name": "Siemens"
   },
   "https://www.allianz.com": {
@@ -188,11 +188,11 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:57:11.952Z",
+    "scrapedAt": "2027-01-02T13:04:16.819Z",
     "name": "Allianz"
   },
   "https://www.bmw.com": {
-    "hash": "30ced35a87e6f8d1354cc9336f158cba",
+    "hash": "a575d97427db6007a390e48e67200836",
     "scores": {
       "accessibility": 80,
       "seo": 100,
@@ -200,11 +200,11 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:57:16.184Z",
+    "scrapedAt": "2027-01-02T13:04:20.484Z",
     "name": "BMW"
   },
   "https://www.mercedes-benz.com": {
-    "hash": "34b47970ed6590d8d15c4c05c056086a",
+    "hash": "5157e0b3c0ef072b256f53f51591a898",
     "scores": {
       "accessibility": 80,
       "seo": 85,
@@ -212,7 +212,7 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:57:18.371Z",
+    "scrapedAt": "2027-01-02T13:04:22.610Z",
     "name": "Mercedes-Benz"
   },
   "https://www.volkswagen.com": {
@@ -224,11 +224,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:21.160Z",
+    "scrapedAt": "2027-01-02T13:04:24.775Z",
     "name": "Volkswagen"
   },
   "https://www.asml.com": {
-    "hash": "197a47eecbf75d12134e8df7925f73e6",
+    "hash": "5fb941bd0c7a9b57a897e59d6848f3aa",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -236,7 +236,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:23.556Z",
+    "scrapedAt": "2027-01-02T13:04:26.964Z",
     "name": "ASML"
   },
   "https://www.nestle.com": {
@@ -248,7 +248,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:25.305Z",
+    "scrapedAt": "2027-01-02T13:04:28.683Z",
     "name": "Nestle"
   },
   "https://www.novartis.com": {
@@ -260,7 +260,7 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:57:26.949Z",
+    "scrapedAt": "2027-01-02T13:04:30.299Z",
     "name": "Novartis"
   },
   "https://www.unilever.com": {
@@ -272,11 +272,11 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:28.607Z",
+    "scrapedAt": "2027-01-02T13:04:31.946Z",
     "name": "Unilever"
   },
   "https://www.hsbc.com": {
-    "hash": "29d4fc6fc319e9971d5dffedcf21727d",
+    "hash": "04be24b4db07cc09d75660403911948d",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -284,7 +284,7 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:57:30.541Z",
+    "scrapedAt": "2027-01-02T13:04:33.998Z",
     "name": "HSBC"
   },
   "https://www.barclays.com": {
@@ -296,23 +296,23 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:57:33.001Z",
+    "scrapedAt": "2027-01-02T13:04:36.902Z",
     "name": "Barclays"
   },
   "https://www.totalenergies.com": {
-    "hash": "04eff08f16bb89f5fc016533fc8a1d40",
+    "hash": "1bb1eff565570f0c355fdf728042bbc1",
     "scores": {
       "accessibility": 100,
-      "seo": 95,
+      "seo": 70,
       "performance": 100,
       "security": 100,
-      "overall": 99
+      "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:57:35.706Z",
+    "scrapedAt": "2027-01-02T13:04:38.802Z",
     "name": "TotalEnergies"
   },
   "https://www.airbus.com": {
-    "hash": "6918556ff0f2f14b80c9691e48e19f21",
+    "hash": "84a79882b6dee4a5a1195adb6cd06c0b",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -320,11 +320,11 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:57:38.064Z",
+    "scrapedAt": "2027-01-02T13:04:41.246Z",
     "name": "Airbus"
   },
   "https://www.earthguardians.org": {
-    "hash": "be50d1012b87f4533b13395fd4d1306d",
+    "hash": "00ecbc0763d49f55b0197665e101fb01",
     "scores": {
       "accessibility": 100,
       "seo": 85,
@@ -332,7 +332,7 @@
       "security": 80,
       "overall": 83
     },
-    "scrapedAt": "2027-01-02T04:57:40.556Z",
+    "scrapedAt": "2027-01-02T13:04:43.677Z",
     "name": "Earth Guardians"
   },
   "https://www.greenpeace.org": {
@@ -344,7 +344,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:42.425Z",
+    "scrapedAt": "2027-01-02T13:04:45.534Z",
     "name": "Greenpeace"
   },
   "https://www.worldwildlife.org": {
@@ -356,7 +356,7 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:57:44.084Z",
+    "scrapedAt": "2027-01-02T13:04:47.167Z",
     "name": "WWF"
   },
   "https://www.redcross.org": {
@@ -368,11 +368,11 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:45.697Z",
+    "scrapedAt": "2027-01-02T13:04:48.806Z",
     "name": "Red Cross"
   },
   "https://www.doctorswithoutborders.org": {
-    "hash": "fe891e86c9420cb4e74eff8cbdc8b901",
+    "hash": "6e07d5529e40d8f814cb736ace84695a",
     "scores": {
       "accessibility": 95,
       "seo": 100,
@@ -380,7 +380,7 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T04:57:47.704Z",
+    "scrapedAt": "2027-01-02T13:04:50.625Z",
     "name": "Doctors Without Borders"
   },
   "https://www.amnesty.org": {
@@ -392,7 +392,7 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:57:49.470Z",
+    "scrapedAt": "2027-01-02T13:04:52.336Z",
     "name": "Amnesty International"
   },
   "https://www.hrw.org": {
@@ -404,11 +404,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:51.577Z",
+    "scrapedAt": "2027-01-02T13:04:54.309Z",
     "name": "Human Rights Watch"
   },
   "https://www.oxfam.org": {
-    "hash": "2593345e9b81ffaa8043ce0337e5b644",
+    "hash": "c58185051f167dccfe6877c52b783f20",
     "scores": {
       "accessibility": 95,
       "seo": 100,
@@ -416,11 +416,11 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T04:57:54.454Z",
+    "scrapedAt": "2027-01-02T13:04:57.612Z",
     "name": "Oxfam"
   },
   "https://www.unicef.org": {
-    "hash": "51217f8447ec4b8333712b96be17a58c",
+    "hash": "cb9e0e5f3fb3d4da2a2ace57d2ce713c",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -428,11 +428,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:56.407Z",
+    "scrapedAt": "2027-01-02T13:04:59.481Z",
     "name": "UNICEF"
   },
   "https://www.wfp.org": {
-    "hash": "0ddb2b3dca5ff18a9be5a5c59934628b",
+    "hash": "399d446f811592d81abf52365c32f1ef",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -440,7 +440,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:57:59.054Z",
+    "scrapedAt": "2027-01-02T13:05:02.199Z",
     "name": "World Food Programme"
   },
   "https://www.sierraclub.org": {
@@ -452,11 +452,11 @@
       "security": 100,
       "overall": 89
     },
-    "scrapedAt": "2027-01-02T04:58:01.660Z",
+    "scrapedAt": "2027-01-02T13:05:04.384Z",
     "name": "Sierra Club"
   },
   "https://www.nrdc.org": {
-    "hash": "5852b454e3d3f1d74e39b3cca68f0838",
+    "hash": "d40447a38418fbc19c081065538097cf",
     "scores": {
       "accessibility": 100,
       "seo": 80,
@@ -464,11 +464,11 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:58:03.749Z",
+    "scrapedAt": "2027-01-02T13:05:07.320Z",
     "name": "NRDC"
   },
   "https://www.nature.org": {
-    "hash": "53c0b4285bcbd61caf1c75051e94cb50",
+    "hash": "b91ee7024fc14d0d1d60a212ad916d98",
     "scores": {
       "accessibility": 80,
       "seo": 95,
@@ -476,11 +476,11 @@
       "security": 100,
       "overall": 89
     },
-    "scrapedAt": "2027-01-02T04:58:06.187Z",
+    "scrapedAt": "2027-01-02T13:05:10.673Z",
     "name": "The Nature Conservancy"
   },
   "https://www.conservation.org": {
-    "hash": "d72476a3020dc14e924c971d595ef6da",
+    "hash": "1bca63a096c563bf0fe240e73fcf6aff",
     "scores": {
       "accessibility": 80,
       "seo": 95,
@@ -488,7 +488,7 @@
       "security": 100,
       "overall": 89
     },
-    "scrapedAt": "2027-01-02T04:58:08.350Z",
+    "scrapedAt": "2027-01-02T13:05:12.598Z",
     "name": "Conservation International"
   },
   "https://www.edf.org": {
@@ -500,7 +500,7 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T04:58:10.383Z",
+    "scrapedAt": "2027-01-02T13:05:14.692Z",
     "name": "Environmental Defense Fund"
   },
   "https://www.rainforest-alliance.org": {
@@ -512,11 +512,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:58:13.660Z",
+    "scrapedAt": "2027-01-02T13:05:17.547Z",
     "name": "Rainforest Alliance"
   },
   "https://www.oceanconservancy.org": {
-    "hash": "0c48108815968ea745041251872d0263",
+    "hash": "5a7d1879b86910f72de43667c0daa018",
     "scores": {
       "accessibility": 50,
       "seo": 100,
@@ -524,11 +524,11 @@
       "security": 100,
       "overall": 79
     },
-    "scrapedAt": "2027-01-02T04:58:16.282Z",
+    "scrapedAt": "2027-01-02T13:05:19.597Z",
     "name": "Ocean Conservancy"
   },
   "https://350.org": {
-    "hash": "8fbfbad64ec7a87542948fca47d447e0",
+    "hash": "cb628e310ca6e41ea50afb530cadb52e",
     "scores": {
       "accessibility": 80,
       "seo": 100,
@@ -536,7 +536,7 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:58:18.492Z",
+    "scrapedAt": "2027-01-02T13:05:22.102Z",
     "name": "350.org"
   },
   "https://www.greenamerica.org": {
@@ -548,11 +548,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:58:20.509Z",
+    "scrapedAt": "2027-01-02T13:05:23.981Z",
     "name": "Green America"
   },
   "https://www.earthday.org": {
-    "hash": "55d8cb0d676f1047186b8b474f74ce14",
+    "hash": "6f4a0b0845c9eadca15d9e158d8b5c35",
     "scores": {
       "accessibility": 60,
       "seo": 100,
@@ -560,7 +560,7 @@
       "security": 100,
       "overall": 81
     },
-    "scrapedAt": "2027-01-02T04:58:22.704Z",
+    "scrapedAt": "2027-01-02T13:05:26.403Z",
     "name": "Earth Day Network"
   },
   "https://support.apple.com": {
@@ -572,7 +572,7 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:58:24.619Z",
+    "scrapedAt": "2027-01-02T13:05:28.284Z",
     "name": "Mac Support"
   },
   "https://discussions.apple.com": {
@@ -584,19 +584,19 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:58:26.583Z",
+    "scrapedAt": "2027-01-02T13:05:30.413Z",
     "name": "Community"
   },
   "https://checkcoverage.apple.com": {
-    "hash": "1f4ef04fbd2754876564966251ee35cf",
+    "hash": "e06ba8e1b282526cfcc505f1cad4b43c",
     "scores": {
       "accessibility": 100,
       "seo": 95,
-      "performance": 85,
+      "performance": 65,
       "security": 100,
-      "overall": 95
+      "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:58:28.449Z",
+    "scrapedAt": "2027-01-02T13:05:32.362Z",
     "name": "Check Coverage"
   },
   "https://card.apple.com": {
@@ -608,11 +608,11 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:58:30.421Z",
+    "scrapedAt": "2027-01-02T13:05:34.295Z",
     "name": "Apply now"
   },
   "https://tv.apple.com": {
-    "hash": "9714cef679485c04266e22a736d92c0d",
+    "hash": "457b01d64363041fdb6f27bc4b92ca15",
     "scores": {
       "accessibility": 80,
       "seo": 100,
@@ -620,11 +620,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:58:32.343Z",
+    "scrapedAt": "2027-01-02T13:05:36.070Z",
     "name": "<picture>\n\t\t\t\t\t<source srcset=\"https://is1-ssl.mzstatic.com/"
   },
   "https://music.apple.com": {
-    "hash": "9877385fba753f320c29eb1afa62840e",
+    "hash": "5d0eb9b80897d4722ed91162f53a1c93",
     "scores": {
       "accessibility": 80,
       "seo": 70,
@@ -632,7 +632,7 @@
       "security": 100,
       "overall": 88
     },
-    "scrapedAt": "2027-01-02T04:58:41.255Z",
+    "scrapedAt": "2027-01-02T13:05:41.390Z",
     "name": "<picture>\n\t\t\t\t\t\t\t\t\t\t\t<source srcset=\"https://is1-ssl.mzstati"
   },
   "https://fitness.apple.com": {
@@ -644,11 +644,11 @@
       "security": 100,
       "overall": 96
     },
-    "scrapedAt": "2027-01-02T04:58:43.822Z",
+    "scrapedAt": "2027-01-02T13:05:43.895Z",
     "name": "<picture>\n\t\t\t\t\t\t\t\t\t\t\t<source srcset=\"https://is1-ssl.mzstati"
   },
   "https://apps.apple.com": {
-    "hash": "7ab28440b2ad68464edb085646886f66",
+    "hash": "a7458c426feda9b328212271a0912481",
     "scores": {
       "accessibility": 80,
       "seo": 80,
@@ -656,19 +656,19 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:58:46.085Z",
+    "scrapedAt": "2027-01-02T13:05:45.842Z",
     "name": "<picture>\n\t\t\t\t\t\t\t\t\t\t<source srcset=\"https://is1-ssl.mzstatic"
   },
   "https://account.apple.com": {
-    "hash": "6d2333790b57f139f57cb6c7c34437d7",
+    "hash": "1ce520993404ef5b7cec12fcea953ad4",
     "scores": {
-      "accessibility": 80,
-      "seo": 55,
+      "accessibility": 100,
+      "seo": 70,
       "performance": 100,
       "security": 100,
-      "overall": 84
+      "overall": 93
     },
-    "scrapedAt": "2027-01-02T04:58:48.431Z",
+    "scrapedAt": "2027-01-02T13:05:48.250Z",
     "name": "Manage Your Apple Account"
   },
   "https://www.icloud.com": {
@@ -680,11 +680,11 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T04:58:50.397Z",
+    "scrapedAt": "2027-01-02T13:05:50.109Z",
     "name": "iCloud.com"
   },
   "https://azure.microsoft.com": {
-    "hash": "4ca45b40e2dcfabd3d90c965a18fde20",
+    "hash": "ae6e3c5b413472bfb0c62caac2ab9bdc",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -692,11 +692,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:58:55.455Z",
+    "scrapedAt": "2027-01-02T13:05:54.563Z",
     "name": "Azure"
   },
   "https://copilot.microsoft.com": {
-    "hash": "0a09fcb351c45984ec33eff71b51157b",
+    "hash": "ddd1a424430a0dcba29ba2372a1e291a",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -704,7 +704,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:58:57.374Z",
+    "scrapedAt": "2027-01-02T13:05:56.691Z",
     "name": "Copilot"
   },
   "https://www.xbox.com": {
@@ -716,11 +716,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:58:59.958Z",
+    "scrapedAt": "2027-01-02T13:05:58.952Z",
     "name": "XBOX"
   },
   "https://support.microsoft.com": {
-    "hash": "629fe4699c37010cdd5d3c1b3d41a245",
+    "hash": "160c882b9854013f2cbc0063d979637b",
     "scores": {
       "accessibility": 70,
       "seo": 95,
@@ -728,7 +728,7 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:59:01.736Z",
+    "scrapedAt": "2027-01-02T13:06:01.031Z",
     "name": "Support"
   },
   "https://apps.microsoft.com": {
@@ -740,11 +740,11 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:59:03.628Z",
+    "scrapedAt": "2027-01-02T13:06:03.472Z",
     "name": "Windows Apps"
   },
   "https://developer.microsoft.com": {
-    "hash": "1cf83777f10cba7a28060c24aebd6649",
+    "hash": "800b067a1fe906435fb4fb63a72ebec4",
     "scores": {
       "accessibility": 100,
       "seo": 95,
@@ -752,7 +752,7 @@
       "security": 100,
       "overall": 99
     },
-    "scrapedAt": "2027-01-02T04:59:06.777Z",
+    "scrapedAt": "2027-01-02T13:06:08.225Z",
     "name": "Microsoft Developer"
   },
   "https://learn.microsoft.com": {
@@ -764,11 +764,11 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:59:08.545Z",
+    "scrapedAt": "2027-01-02T13:06:10.167Z",
     "name": "Microsoft Learn"
   },
   "https://techcommunity.microsoft.com": {
-    "hash": "0434747a9229449f7df7eefac1b39169",
+    "hash": "d7412aa58ad44a85ac02ede3287fc62f",
     "scores": {
       "accessibility": 80,
       "seo": 95,
@@ -776,7 +776,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:59:14.883Z",
+    "scrapedAt": "2027-01-02T13:06:22.015Z",
     "name": "Microsoft Tech Community"
   },
   "https://marketplace.microsoft.com": {
@@ -788,7 +788,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:59:16.483Z",
+    "scrapedAt": "2027-01-02T13:06:23.639Z",
     "name": "Microsoft Marketplace"
   },
   "https://visualstudio.microsoft.com": {
@@ -800,7 +800,7 @@
       "security": 100,
       "overall": 99
     },
-    "scrapedAt": "2027-01-02T04:59:18.614Z",
+    "scrapedAt": "2027-01-02T13:06:25.635Z",
     "name": "Visual Studio"
   },
   "https://blog.google": {
@@ -812,11 +812,11 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:59:20.723Z",
+    "scrapedAt": "2027-01-02T13:06:27.435Z",
     "name": "News"
   },
   "https://deepmind.google": {
-    "hash": "34b9eda06f180ad414527f226a1d6674",
+    "hash": "d73f251528f04e62aa53703f937a195f",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -824,11 +824,11 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:59:23.090Z",
+    "scrapedAt": "2027-01-02T13:06:29.650Z",
     "name": "Learn all about our leading AI models — and discover their c"
   },
   "https://ai.google": {
-    "hash": "53fd1a7f42bd435c0dd90b03395498af",
+    "hash": "fb07dc3803c145ee29ac5e92b5632d4b",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -836,19 +836,19 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T04:59:26.182Z",
+    "scrapedAt": "2027-01-02T13:06:32.067Z",
     "name": "See how we’re tackling some of the most challenging problems"
   },
   "https://www.youtube.com": {
-    "hash": "fb1f037963141034648011d5430c9687",
+    "hash": "48b6955c8c2728d6cfac64260c6d14e6",
     "scores": {
-      "accessibility": 90,
+      "accessibility": 75,
       "seo": 95,
       "performance": 80,
       "security": 100,
-      "overall": 91
+      "overall": 88
     },
-    "scrapedAt": "2027-01-02T04:59:28.573Z",
+    "scrapedAt": "2027-01-02T13:06:34.218Z",
     "name": "Link to Youtube Video"
   },
   "https://www.blog.google": {
@@ -860,7 +860,7 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:59:30.709Z",
+    "scrapedAt": "2027-01-02T13:06:36.353Z",
     "name": "Blog"
   },
   "https://careers.google.com": {
@@ -872,7 +872,7 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T04:59:32.812Z",
+    "scrapedAt": "2027-01-02T13:06:38.546Z",
     "name": "Careers"
   },
   "https://support.google.com": {
@@ -884,7 +884,7 @@
       "security": 100,
       "overall": 83
     },
-    "scrapedAt": "2027-01-02T04:59:35.152Z",
+    "scrapedAt": "2027-01-02T13:06:40.800Z",
     "name": "Help Center"
   },
   "https://abc.xyz": {
@@ -896,19 +896,19 @@
       "security": 100,
       "overall": 83
     },
-    "scrapedAt": "2027-01-02T04:59:37.751Z",
+    "scrapedAt": "2027-01-02T13:06:43.760Z",
     "name": "Investor Relations"
   },
   "https://google.com": {
-    "hash": "076a0957cd5ea8bbb9d6bc71fd100518",
+    "hash": "21f216cb7046e33e67988d93bfba05e8",
     "scores": {
       "accessibility": 100,
-      "seo": 70,
+      "seo": 55,
       "performance": 80,
       "security": 100,
-      "overall": 88
+      "overall": 84
     },
-    "scrapedAt": "2027-01-02T04:59:39.760Z",
+    "scrapedAt": "2027-01-02T13:06:45.687Z",
     "name": "Accessibility"
   },
   "https://crisisresponse.google": {
@@ -920,7 +920,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:59:41.700Z",
+    "scrapedAt": "2027-01-02T13:06:47.806Z",
     "name": "Crisis Response"
   },
   "https://www.google.org": {
@@ -932,11 +932,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:59:43.530Z",
+    "scrapedAt": "2027-01-02T13:06:49.540Z",
     "name": "Google.org"
   },
   "https://music.amazon.com": {
-    "hash": "2805fccee68ac782b04992bfb0be3ae1",
+    "hash": "193437ab248a4c7e0bca13b13d9ec297",
     "scores": {
       "accessibility": 95,
       "seo": 100,
@@ -944,11 +944,11 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T04:59:46.118Z",
+    "scrapedAt": "2027-01-02T13:06:51.778Z",
     "name": "Music Library"
   },
   "https://health.amazon.com": {
-    "hash": "6947c64dd1f33ad8c2e4b9024d58cc4e",
+    "hash": "699852d4f6c41c6031ec0eb37e37e4cf",
     "scores": {
       "accessibility": 70,
       "seo": 95,
@@ -956,19 +956,19 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T04:59:48.344Z",
+    "scrapedAt": "2027-01-02T13:06:54.119Z",
     "name": "Health AI"
   },
   "https://pharmacy.amazon.com": {
-    "hash": "cf1c5cad9a419bbbc1b806fc896bd9f6",
+    "hash": "d352ba6106d4e1454213880addec4877",
     "scores": {
-      "accessibility": 75,
+      "accessibility": 70,
       "seo": 95,
       "performance": 65,
       "security": 100,
-      "overall": 84
+      "overall": 83
     },
-    "scrapedAt": "2027-01-02T04:59:50.654Z",
+    "scrapedAt": "2027-01-02T13:06:56.423Z",
     "name": "Pharmacy"
   },
   "https://www.amazon.jobs": {
@@ -980,11 +980,11 @@
       "security": 100,
       "overall": 89
     },
-    "scrapedAt": "2027-01-02T04:59:53.823Z",
+    "scrapedAt": "2027-01-02T13:06:59.090Z",
     "name": "Careers"
   },
   "https://www.aboutamazon.com": {
-    "hash": "6aef9f52af2f70d7c75546e9fd72a222",
+    "hash": "364c2cfc79c71060e90f31799f5831ba",
     "scores": {
       "accessibility": 95,
       "seo": 100,
@@ -992,7 +992,7 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T04:59:55.689Z",
+    "scrapedAt": "2027-01-02T13:07:00.827Z",
     "name": "Amazon Newsletter"
   },
   "https://sustainability.aboutamazon.com": {
@@ -1004,7 +1004,7 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T04:59:59.292Z",
+    "scrapedAt": "2027-01-02T13:07:03.779Z",
     "name": "Sustainability"
   },
   "https://www.amazon.science": {
@@ -1016,11 +1016,11 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T05:00:01.560Z",
+    "scrapedAt": "2027-01-02T13:07:05.766Z",
     "name": "Amazon Science"
   },
   "https://sell.amazon.com": {
-    "hash": "011e687e02cbd02428a8a9ca2ebb8b6e",
+    "hash": "aa992f6efa9deb58ac28acd490dd5cb4",
     "scores": {
       "accessibility": 50,
       "seo": 95,
@@ -1028,7 +1028,7 @@
       "security": 100,
       "overall": 81
     },
-    "scrapedAt": "2027-01-02T05:00:03.603Z",
+    "scrapedAt": "2027-01-02T13:07:07.961Z",
     "name": "Sell on Amazon"
   },
   "https://developer.amazon.com": {
@@ -1040,7 +1040,7 @@
       "security": 100,
       "overall": 81
     },
-    "scrapedAt": "2027-01-02T05:00:05.933Z",
+    "scrapedAt": "2027-01-02T13:07:10.320Z",
     "name": "Sell apps on Amazon"
   },
   "https://supply.amazon.com": {
@@ -1052,11 +1052,11 @@
       "security": 100,
       "overall": 80
     },
-    "scrapedAt": "2027-01-02T05:00:07.905Z",
+    "scrapedAt": "2027-01-02T13:07:12.366Z",
     "name": "Supply to Amazon"
   },
   "https://cloud.google.com": {
-    "hash": "5607178e595a81f3bff92aa771d759d3",
+    "hash": "b9ea989b48feaf36b4008a39a3edff35",
     "scores": {
       "accessibility": 100,
       "seo": 95,
@@ -1064,11 +1064,11 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T05:00:10.189Z",
+    "scrapedAt": "2027-01-02T13:07:14.315Z",
     "name": "Learn more"
   },
   "https://qgis.org": {
-    "hash": "1e435553d4cdfa28b30ebfdeb4cc0a53",
+    "hash": "c779212f4f3d60ee4205d61c0b9e14a8",
     "scores": {
       "accessibility": 50,
       "seo": 85,
@@ -1076,7 +1076,7 @@
       "security": 100,
       "overall": 84
     },
-    "scrapedAt": "2027-01-02T05:00:12.764Z",
+    "scrapedAt": "2027-01-02T13:07:17.470Z",
     "name": "QGIS.org"
   },
   "https://oslandia.com": {
@@ -1088,7 +1088,7 @@
       "security": 100,
       "overall": 84
     },
-    "scrapedAt": "2027-01-02T05:00:15.777Z",
+    "scrapedAt": "2027-01-02T13:07:21.642Z",
     "name": "Oslandia.com"
   },
   "https://affiliate-program.amazon.com": {
@@ -1100,7 +1100,7 @@
       "security": 100,
       "overall": 86
     },
-    "scrapedAt": "2027-01-02T05:00:17.742Z",
+    "scrapedAt": "2027-01-02T13:07:23.945Z",
     "name": "Become an Affiliate"
   },
   "https://health.google": {
@@ -1112,7 +1112,7 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T05:00:19.645Z",
+    "scrapedAt": "2027-01-02T13:07:25.830Z",
     "name": "Google for Health"
   },
   "https://copilot.com": {
@@ -1124,7 +1124,7 @@
       "security": 100,
       "overall": 95
     },
-    "scrapedAt": "2027-01-02T05:00:21.647Z",
+    "scrapedAt": "2027-01-02T13:07:27.894Z",
     "name": "Copilot"
   },
   "https://www.adobe.com": {
@@ -1136,7 +1136,7 @@
       "security": 100,
       "overall": 85
     },
-    "scrapedAt": "2027-01-02T04:57:04.560Z",
+    "scrapedAt": "2027-01-02T13:04:10.074Z",
     "name": "Adobe"
   },
   "https://investor.apple.com": {
@@ -1148,7 +1148,7 @@
       "security": 100,
       "overall": 88
     },
-    "scrapedAt": "2027-01-02T05:00:23.692Z",
+    "scrapedAt": "2027-01-02T13:07:30.099Z",
     "name": "Investors"
   },
   "https://locate.apple.com": {
@@ -1160,11 +1160,11 @@
       "security": 100,
       "overall": 99
     },
-    "scrapedAt": "2027-01-02T05:00:25.463Z",
+    "scrapedAt": "2027-01-02T13:07:32.051Z",
     "name": "other retailer"
   },
   "https://go.microsoft.com": {
-    "hash": "78e5ec25c7f07b5261b49d84b4a90074",
+    "hash": "004b61fe454562af623b769885c1504b",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -1172,19 +1172,19 @@
       "security": 100,
       "overall": 91
     },
-    "scrapedAt": "2027-01-02T05:00:28.752Z",
+    "scrapedAt": "2027-01-02T13:07:35.337Z",
     "name": "Privacy Statement"
   },
   "https://aka.ms": {
-    "hash": "c8f83bc5bc4ce4362745518bdaffc5ff",
+    "hash": "8372f3a359c5f3150792ea5f37d9d043",
     "scores": {
-      "accessibility": 95,
-      "seo": 55,
+      "accessibility": 80,
+      "seo": 70,
       "performance": 100,
       "security": 100,
       "overall": 88
     },
-    "scrapedAt": "2027-01-02T05:00:30.819Z",
+    "scrapedAt": "2027-01-02T13:07:37.513Z",
     "name": "Third-Party Cookies"
   },
   "https://policies.google.com": {
@@ -1196,7 +1196,7 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T05:00:32.787Z",
+    "scrapedAt": "2027-01-02T13:07:39.577Z",
     "name": "Learn more"
   },
   "https://blog.youtube": {
@@ -1208,7 +1208,7 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T05:00:34.614Z",
+    "scrapedAt": "2027-01-02T13:07:41.346Z",
     "name": "Let's go"
   },
   "https://offers.appleone.apple": {
@@ -1220,11 +1220,11 @@
       "security": 100,
       "overall": 90
     },
-    "scrapedAt": "2027-01-02T05:00:36.892Z",
+    "scrapedAt": "2027-01-02T13:07:43.809Z",
     "name": "Learn more"
   },
   "https://googlebook.google": {
-    "hash": "4268759f6231dda341ec766f618aa0f2",
+    "hash": "0da8f08dc1f6a2a995c1fcaf3e6cedbf",
     "scores": {
       "accessibility": 100,
       "seo": 100,
@@ -1232,7 +1232,7 @@
       "security": 100,
       "overall": 100
     },
-    "scrapedAt": "2027-01-02T05:00:38.936Z",
+    "scrapedAt": "2027-01-02T13:07:45.681Z",
     "name": "Shop now"
   },
   "https://partnermarketinghub.withgoogle.com": {
@@ -1244,7 +1244,7 @@
       "security": 100,
       "overall": 93
     },
-    "scrapedAt": "2027-01-02T05:00:41.448Z",
+    "scrapedAt": "2027-01-02T13:07:48.133Z",
     "name": "Partner Marketing Hub"
   },
   "https://www.lvmh.com": {
@@ -1268,19 +1268,19 @@
       "security": 100,
       "overall": 94
     },
-    "scrapedAt": "2027-01-02T05:00:43.720Z",
+    "scrapedAt": "2027-01-02T13:07:50.134Z",
     "name": "Dive in"
   },
   "https://www.amazon.ca": {
-    "hash": "fe06a898bb9769e4a501e468dd3348a6",
+    "hash": "b6f0afb5fe0b03d5b97d9ed89425a099",
     "scores": {
-      "accessibility": 80,
-      "seo": 55,
-      "performance": 100,
+      "accessibility": 100,
+      "seo": 80,
+      "performance": 80,
       "security": 100,
-      "overall": 84
+      "overall": 90
     },
-    "scrapedAt": "2027-01-02T05:00:45.407Z",
+    "scrapedAt": "2027-01-02T13:07:52.866Z",
     "name": "Shop on Amazon.ca"
   }
 }
